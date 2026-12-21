@@ -259,6 +259,9 @@ td.wn{font-weight:600;color:var(--text)}
 .cm.open .t{-webkit-line-clamp:unset}
 .cm .more{font-size:11px;color:var(--blue);background:0;border:0;padding:3px 0 0}
 .cm .tags{margin-top:5px;display:flex;flex-wrap:wrap;gap:5px}
+.cm .pics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.cm .pics img{width:88px;height:88px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
+.cm .pics img:hover{transform:translateY(-1px) scale(1.02);box-shadow:0 4px 14px rgba(0,0,0,.14)}
 .tg{font-size:11px;font-weight:600;background:var(--blue-tint);color:var(--blue);border:1px solid var(--blue-line);border-radius:6px;padding:1px 6px;cursor:pointer}
 .tg:hover{background:var(--blue-line)}
 .tg.g{background:var(--surface-2);color:var(--muted);border-color:var(--line);cursor:default}
@@ -318,6 +321,12 @@ td.wn{font-weight:600;color:var(--text)}
 }
 
 /* 评论原文弹窗 */
+/* 评论图片大图查看 */
+.lb{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.86);padding:22px;cursor:zoom-out;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.lb.show{display:flex}
+.lb img{max-width:95vw;max-height:92vh;border-radius:10px;box-shadow:0 24px 80px rgba(0,0,0,.55);background:#111}
+.lb .lb-x{position:absolute;top:16px;right:18px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-size:15px;cursor:pointer;line-height:1}
+.lb .lb-x:hover{background:rgba(255,255,255,.2)}
 .cm-back{position:fixed;inset:0;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;
   transition:opacity .18s var(--ease);z-index:92}
 .cm-back.on{opacity:1;pointer-events:auto}
@@ -408,7 +417,7 @@ td.wn{font-weight:600;color:var(--text)}
   <div class="tb-inner">
     <div class="brand">
       <h1>评论区画师推荐分析</h1>
-      <a class="cref" href="https://www.bilibili.com/video/BV15cxq6tEFW" target="_blank" rel="noopener" title="在 B 站打开该视频">BV15cxq6tEFW</a>
+      <a class="cref" href="https://www.bilibili.com/video/BV15cxq6tEFW" target="_blank" rel="noopener">BV15cxq6tEFW</a>
     </div>
     <nav class="anchors" aria-label="区块导航">
       <a href="#sec-artists" data-anchor="sec-artists">画师</a>
@@ -478,10 +487,12 @@ td.wn{font-weight:600;color:var(--text)}
   </section>
 
   <section id="sec-about">
-    <div class="sec-head"><h2>口径说明</h2><span class="n">抓取方式 · 分类规则 · 计数规则</span></div>
+    <div class="sec-head"><h2>口径说明</h2></div>
     <div class="notes-grid" id="about"></div>
   </section>
 </main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="查看评论图片"><img id="lbImg" alt=""><button class="lb-x" id="lbClose" aria-label="关闭">✕</button></div>
 
 <div class="cm-back" id="cmBack"></div>
 <aside class="cm-modal" id="cmModal" role="dialog" aria-modal="true" aria-label="评论原文">
@@ -590,6 +601,8 @@ function toast(msg){
   clearTimeout(toastTimer); toastTimer = setTimeout(()=>el.classList.remove('on'), 1500);
 }
 
+function closeLightbox(){ const lb = $('lb'); if (lb) lb.classList.remove('show'); const im = $('lbImg'); if (im) im.src = ''; }
+
 const CAT_LABEL = { artist_rec:'画师推荐', work_only:'推荐作品（未点名）', ask:'求推荐 / 提问', chat:'普通评论', empty:'无实质内容' };
 const CAT_COLOR = { artist_rec:'var(--blue)', work_only:'var(--teal)', ask:'var(--orange)', chat:'var(--gray)', empty:'var(--line-2)' };
 
@@ -622,7 +635,7 @@ function renderStats(){
     <div class="stat"><div class="k">一级 + 二级</div><div class="v">${d.meta.rootCount}<span class="sub">+</span>${d.meta.subCount}</div></div>
     <div class="stat clickable" id="statArtists" title="点击查看相对上次发布新增的画师 / 作品"><div class="k">去重画师</div><div class="v">${d.stats.artistCount}<span class="u">位</span></div></div>
     <div class="stat"><div class="k">累计提及</div><div class="v">${d.stats.mentionCount}<span class="u">次</span></div></div>
-    <div class="stat upd" id="statDelta" title="点「画师」或「作品」查看相对上次发布的新增内容"><div class="k">数据更新</div><div class="v">${esc((u.lastFetchAt||d.meta.fetchedAt).slice(5,16))}<span class="u">${deltaText(u)}</span></div><div class="k sub2">每小时自动增量更新 · 上次发布 ${esc((u.publishedAt||'').slice(5,16)) || '—'} · <b class="lk-inline">画师</b> / <b class="lk-inline">作品</b> 点击看新增</div></div>
+    <div class="stat upd" id="statDelta"><div class="k">数据更新</div><div class="v">${esc((u.lastFetchAt||d.meta.fetchedAt).slice(5,16))}<span class="u">${deltaText(u)}</span></div><div class="k sub2">上次发布 ${esc((u.publishedAt||'').slice(5,16)) || '—'} · <b class="lk-inline">画师</b> / <b class="lk-inline">作品</b> 点击看新增</div></div>
 `;
   const c = d.stats.categories, total = d.meta.totalCount, order = ['artist_rec','work_only','ask','chat','empty'];
   const bar = order.map(k => c[k] ? `<span style="width:${(c[k]/total*100).toFixed(2)}%;background:${CAT_COLOR[k]}"></span>` : '').join('');
@@ -921,6 +934,7 @@ function renderComments(){
         ${c.artists.length?`<button class="cp" data-cp="${i}">复制画师名 ${c.artists.length}</button>`:''}
       </div>
       <div class="t">${esc(c.content)}</div>
+      ${c.pictures && c.pictures.length ? `<div class="pics">${c.pictures.map(p=>`<img loading="lazy" src="${esc(p.src)}" alt="评论配图" data-lb="${esc(p.src)}">`).join('')}</div>` : ''}
       ${c.content.length > 90 ? `<button class="more" data-more="${i}">展开全部</button>` : ''}
       <div class="tags">
         ${c.artists.map(a=>`<span class="tg" data-a="${esc(a.artist)}">${esc(a.artist)}${a.written&&a.written!==a.artist?'（'+esc(a.written)+'）':''}</span>`).join('')}
@@ -935,6 +949,7 @@ function renderComments(){
     copyText([...new Set(c.artists.map(x=>x.artist))].join('\n'), b);
   });
   root.querySelectorAll('[data-a]').forEach(el => el.onclick = () => jumpToArtist(el.dataset.a));
+  root.querySelectorAll('[data-lb]').forEach(img => img.onclick = () => { $('lbImg').src = img.dataset.lb; $('lb').classList.add('show'); });
   $('loadMore').style.display = state.limit < list.length ? '' : 'none';
   $('loadMore').textContent = `显示更多（还有 ${Math.max(0, list.length - state.limit)} 条）`;
 }
@@ -949,12 +964,12 @@ function renderAbout(){
     <li>抓取时间 ${esc(d.meta.fetchedAt)}</li>
     <li>一级评论 ${d.meta.rootCount} 条 + 二级评论 ${d.meta.subCount} 条 = ${d.meta.totalCount} 条</li>
     <li>${d.meta.claimedReplyCount
-      ? `覆盖完整：已抓到 ${d.meta.totalCount} 条（接口标称 ${d.meta.claimedReplyCount} 条，差额属平台计数口径／已删除或风控隐藏，以实际抓到为准）`
+      ? `已抓到 ${d.meta.totalCount} 条 · 接口标称 ${d.meta.claimedReplyCount} 条（差额为平台计数口径差异）`
       : `已抓 ${d.meta.totalCount} 条`}</li>
   </ul></div>
   <div class="note"><h3>抓取方式</h3><ul>
     <li>一级评论走两条通道取并集：x/v2/reply/main（懒加载）＋ x/v2/reply（pn 分页）</li>
-    <li>单一接口会漏整栋热楼：x/v2/reply/main 只返回热门池，实测漏掉过一条 296 条回复的楼；旧接口能翻到它</li>
+    <li>x/v2/reply/main 只返回热门池，部分热楼需用分页接口补全</li>
     <li>二级评论走 x/v2/reply/reply 逐楼翻页，直到声明条数为止，不设条数上限</li>
   </ul></div>
   <div class="note"><h3>分类口径</h3><ul>
@@ -1001,6 +1016,8 @@ function init(){
   $('deltaClose').onclick = closeDelta;
   $('deltaBack').onclick = closeDelta;
   $('cmBack').onclick = closeComment;
+  $('lbClose').onclick = closeLightbox;
+  $('lb').onclick = (e) => { if (e.target === $('lb')) closeLightbox(); };
   $('copyAllNames').onclick = e => copyText(visibleArtists().map(a=>a.name).join('\n'), e.currentTarget);
   $('copyAllList').onclick = e => copyText('B站评论区画师推荐榜\n' + visibleArtists().map((a,i)=>`${i+1}. ${a.name}（提及 ${a.mentions} 次 / ${a.users} 人推荐${a.aliases.length?'；别名 '+a.aliases.join(' / '):''}）`).join('\n'), e.currentTarget);
   $('loadMore').onclick = () => { state.limit += 96; renderComments(); };
@@ -1025,7 +1042,8 @@ function init(){
     else if (ev.key === 'ArrowUp'){ ev.preventDefault(); state.sel = Math.max(state.sel-1, 0); syncRows(); renderDetail(); }
     else if (ev.key === 'Enter'){ const a = visibleArtists()[state.sel]; if (a) copyText(a.name); }
     else if (ev.key === 'Escape'){
-      if ($('cmModal').classList.contains('on')) closeComment();
+      if ($('lb').classList.contains('show')) closeLightbox();
+      else if ($('cmModal').classList.contains('on')) closeComment();
       else { closeRandom(); closeSheet(); $('q').blur(); }
     }
     else if ($('modal').classList.contains('on') && (ev.key === 'ArrowRight' || ev.key === 'r' || ev.key === 'R')){ ev.preventDefault(); openRandom(); }
