@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21 10:31:56",
+ "generatedAt": "2026-12-21 10:55:57",
  "comments": {
   "325593159568": {
    "category": "chat",
@@ -361,31 +361,24 @@
    ]
   },
   "322504073008": {
-   "category": "work_only",
+   "category": "ask",
    "artists": [],
-   "works": [
-    "1060255"
-   ],
-   "reason": "主干求作品名（给数字），楼中楼已答 JM 号 1060255，画师海濑苍羽（已收录）",
+   "works": [],
+   "reason": "求作品编号（求车牌），楼中楼已答 1060255",
    "mentions": []
   },
   "322932930320": {
-   "category": "work_only",
+   "category": "ask",
    "artists": [],
-   "works": [
-    "1454717"
-   ],
-   "reason": "配图求英雄，楼中楼答 JM 号 1454717",
+   "works": [],
+   "reason": "配图求英雄（求画师/出处），楼中楼已答 1454717",
    "mentions": []
   },
   "322469969392": {
-   "category": "work_only",
+   "category": "ask",
    "artists": [],
-   "works": [
-    "COMIC アンスリウム 2025年1月号",
-    "屬於我的神明大人 2"
-   ],
-   "reason": "配图问两名角色出处，楼中楼识图答：图一 COMIC アンスリウム 2025年1月号、图二 屬於我的神明大人 2",
+   "works": [],
+   "reason": "配图问角色出处，楼中楼已答作品名",
    "mentions": []
   },
   "322438385088": {
@@ -396,6 +389,41 @@
     "1198896"
    ],
    "reason": "讨论本子分类时明确点名两个作品号：1038310（两本）与 1198896",
+   "mentions": []
+  },
+  "318671560929": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "吐槽某作品剧情，未报作品名、未点名画师",
+   "mentions": []
+  },
+  "322410685232": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "赞美画风与眼睛，未提作品名与画师名",
+   "mentions": []
+  },
+  "322389462720": {
+   "category": "ask",
+   "artists": [],
+   "works": [],
+   "reason": "询问 Digital Lover 的作者是谁",
+   "mentions": []
+  },
+  "318705645649": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "辨认/讨论某画师画风，未点名、未报作品名",
+   "mentions": []
+  },
+  "322438305072": {
+   "category": "ask",
+   "artists": [],
+   "works": [],
+   "reason": "询问视频里说的是哪位画师",
    "mentions": []
   }
  }

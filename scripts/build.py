@@ -3,7 +3,7 @@
 """由 store/ 重新生成画师榜与网页数据。
 
 输入：store/comments.json、store/mentions.json、store/config.json
-输出：artists_raw.json、data.json、画师推荐榜.md、画师推荐榜.csv
+输出：artists_raw.json、data.json、comments.json、画师推荐榜.md、画师推荐榜.csv
 
 每次 fetch.py 跑完都执行一次即可。
 """
@@ -246,17 +246,28 @@ out = {
               "mentionCount": sum(a["mentions"] for a in artists_out)},
     "artists": artists_out,
     "works": WORKS,
-    "comments": [{
-        "rpid": c["rpid"], "rootNo": c["rootNo"], "isSub": c["isSub"], "user": c["user"], "like": c["like"],
-        "ctime": c.get("ctime", 0), "firstSeen": c.get("firstSeen", ""),
-        "content": c["content"], "category": cat.get(c["rpid"], "chat"),
-        "pictures": c.get("pictures", []),
-        "artists": mention_by_comment.get(c["rpid"], []),
-        "workInfo": WORK_ONLY.get(str(c["rpid"])) if not c["isSub"] else None,
-        "rootUser": c.get("rootUser", ""),
-    } for c in allc],
+    "workMentions": [{
+        "rpid": c["rpid"], "rootNo": c["rootNo"], "user": c["user"], "like": c["like"],
+        "ctime": c.get("ctime", 0),
+        "works": (WORK_ONLY.get(str(c["rpid"])) or {}).get("works") or [],
+        "resolved": (WORK_ONLY.get(str(c["rpid"])) or {}).get("resolved_by_reply") or "",
+        "desc": (WORK_ONLY.get(str(c["rpid"])) or {}).get("desc") or "",
+        "pictures": c.get("pictures") or [],
+    } for c in allc if not c["isSub"] and cat.get(c["rpid"]) == "work_only"],
 }
+comments_out = [{
+    "rpid": c["rpid"], "rootNo": c["rootNo"], "isSub": c["isSub"], "user": c["user"], "like": c["like"],
+    "ctime": c.get("ctime", 0), "firstSeen": c.get("firstSeen", ""),
+    "content": c["content"], "category": cat.get(c["rpid"], "chat"),
+    "pictures": c.get("pictures", []),
+    "artists": mention_by_comment.get(c["rpid"], []),
+    "workInfo": WORK_ONLY.get(str(c["rpid"])) if not c["isSub"] else None,
+    "rootUser": c.get("rootUser", ""),
+} for c in allc]
 json.dump(out, open(S("data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# 评论区数据单独成包：首屏只需画师与作品，评论在页面下方，按需异步加载
+json.dump({"generatedAt": out["meta"]["fetchedAt"], "count": len(comments_out), "comments": comments_out},
+          open(S("comments.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # CSV / MD
 with open(S("画师推荐榜.csv"), "w", encoding="utf-8-sig", newline="") as f:
@@ -305,7 +316,7 @@ add("")
 add("## 四、只推荐了作品、没点名画师的评论\n")
 add("| 编号 | 评论人 | 原文 | 处理结果 |")
 add("| ---: | --- | --- | --- |")
-for c in out["comments"]:
+for c in comments_out:
     if c["category"] == "work_only":
         info = c["workInfo"] or {}
         add(f"| #{c['rootNo']} | {c['user']} | {c['content'].replace('|','／')[:60]} | {info.get('desc','')} |")

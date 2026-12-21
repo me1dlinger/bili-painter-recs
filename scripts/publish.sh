@@ -4,6 +4,7 @@ set -e
 cd /vol1/1000/Data/codes/files/bili-painter-report
 cp web/public/index.html docs/index.html
 cp data.json docs/data.json
+cp comments.json docs/comments.json
 
 # 记下这次发布的快照，供下一轮 build 计算「相对上次发布」的增量
 python3 - <<'PYEOF'

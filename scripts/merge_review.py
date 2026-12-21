@@ -135,6 +135,18 @@ def main():
         work_only_added += 1
     print(f"work_only 作品落盘 {work_only_added} 条")
 
+    # 改判：原本是 work_only、本轮改判为其他分类的，删除旧的作品落盘条目
+    work_only_removed = 0
+    wo_all = cfg.get("workOnly") or {}
+    for rpid, entry in rv.items():
+        if entry.get("category") == "work_only":
+            continue
+        if str(rpid) in wo_all:
+            del wo_all[str(rpid)]
+            work_only_removed += 1
+    if work_only_removed:
+        print(f"work_only 改判清理 {work_only_removed} 条")
+
     # ---------- 3. 回写 config.json（仅增量） ----------
     json.dump(cfg, open(os.path.join(STORE, "config.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

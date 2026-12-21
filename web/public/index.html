@@ -15,7 +15,7 @@
   --line:#e6e6eb; --line-2:#d2d2d7;
   --blue:#0071e3; --blue-tint:#eef5ff; --blue-line:#cfe3fa;
   --teal:#30b0c7; --orange:#ff9500; --green:#34c759; --gray:#8e8e93;
-  --radius:14px; --radius-sm:9px;
+  --radius:14px;
   --shadow:0 1px 2px rgba(0,0,0,.04), 0 4px 14px rgba(0,0,0,.05);
   --ease:cubic-bezier(.22,.61,.36,1);
 }
@@ -49,13 +49,13 @@ input,select{font-family:inherit}
 }
 @media (prefers-color-scheme: dark){.topbar{background:rgba(0,0,0,.78)}}
 .tb-inner{max-width:1500px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:18px;min-height:56px}
-.anchors{display:flex;gap:2px;background:var(--surface-2);border:1px solid var(--line);border-radius:9px;padding:2px}
-.anchors a{font-size:12.5px;font-weight:500;color:var(--text-2);text-decoration:none;padding:5px 11px;border-radius:7px;transition:background .16s var(--ease)}
+.anchors{display:flex;gap:2px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:2px}
+.anchors a{font-size:12.5px;font-weight:500;color:var(--text-2);text-decoration:none;padding:5px 11px;border-radius:6px;transition:background .16s var(--ease)}
 .anchors a:hover{background:var(--surface)}
 .anchors a.on{background:var(--surface);color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,.06)}
 .brand{display:flex;align-items:baseline;gap:10px;flex:0 0 auto}
 .brand h1{font-size:16px;font-weight:600;letter-spacing:-.01em;margin:0;white-space:nowrap}
-.brand .cref{font-size:11px;color:var(--muted-2);letter-spacing:.02em;text-decoration:none;border-radius:5px;padding:2px 5px;margin-left:-5px;transition:background .16s var(--ease),color .16s var(--ease)}
+.brand .cref{font-size:11px;color:var(--muted-2);letter-spacing:.02em;text-decoration:none;border-radius:6px;padding:2px 5px;margin-left:-5px;transition:background .16s var(--ease),color .16s var(--ease)}
 .brand .cref:hover{background:var(--surface-2);color:var(--blue)}
 .tb-tools{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:nowrap;justify-content:flex-end;min-width:0}
 .field{
@@ -96,7 +96,7 @@ input,select{font-family:inherit}
 .dd.open .dd-btn .chev{transform:rotate(180deg)}
 .dd-panel{
   position:absolute;z-index:60;top:calc(100% + 6px);left:0;min-width:190px;padding:4px;
-  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
   box-shadow:0 14px 36px rgba(0,0,0,.16),0 2px 8px rgba(0,0,0,.08);
   opacity:0;transform:translateY(-4px) scale(.985);pointer-events:none;
   transition:opacity .16s var(--ease),transform .16s var(--ease);
@@ -104,7 +104,7 @@ input,select{font-family:inherit}
 }
 .dd.open .dd-panel{opacity:1;transform:none;pointer-events:auto}
 .dd-opt{
-  display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;font-size:13px;
+  display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;font-size:13px;
   color:var(--text);cursor:pointer;white-space:nowrap;
 }
 .dd-opt:hover{background:var(--surface-2)}
@@ -138,7 +138,7 @@ main{max-width:1500px;margin:0 auto;padding:0 24px 72px}
 .stat.upd .v{font-size:19px}
 .stat.upd .sub2{text-transform:none;letter-spacing:0;font-weight:400;margin-top:4px;white-space:normal;line-height:1.4}
 .dist{margin:0 0 12px}
-.distbar{display:flex;height:9px;border-radius:5px;overflow:hidden;background:var(--surface-3)}
+.distbar{display:flex;height:9px;border-radius:6px;overflow:hidden;background:var(--surface-3)}
 .distbar span{display:block;height:100%}
 .distbar span+span{box-shadow:0 0 0 1px var(--surface) inset}
 .distlegend{display:flex;gap:16px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:8px}
@@ -210,7 +210,7 @@ main{max-width:1500px;margin:0 auto;padding:0 24px 72px}
 .d-label{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 8px}
 .d-label.mt{margin-top:16px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px}
-.chip{font-size:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:7px;padding:3px 8px;color:var(--text-2)}
+.chip{font-size:12px;background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--text-2)}
 .chip.work{background:var(--blue-tint);border-color:var(--blue-line);color:var(--blue);font-weight:500;cursor:pointer}
 .chip.work:hover{background:var(--blue-line)}
 .tips{margin:0;padding:0;list-style:none}
@@ -223,7 +223,7 @@ main{max-width:1500px;margin:0 auto;padding:0 24px 72px}
 .ev .h b{color:var(--text-2);font-weight:600;font-size:11.5px}
 .ev .t{font-size:12.5px;color:var(--text-2);line-height:1.55;word-break:break-word}
 .ev.sub{border-left-color:var(--blue-line)}
-.pill{font-size:10px;background:var(--surface-3);color:var(--muted);border-radius:5px;padding:1px 5px;font-weight:600}
+.pill{font-size:10px;background:var(--surface-3);color:var(--muted);border-radius:6px;padding:1px 5px;font-weight:600}
 .d-empty{padding:40px 18px;text-align:center;color:var(--muted);font-size:13px}
 
 /* ---------- 通用区块 ---------- */
@@ -240,7 +240,7 @@ td.wn{font-weight:600;color:var(--text)}
 /* 评论 */
 .filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .fbtn{
-  border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:5px 11px;font-size:12.5px;
+  border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:5px 11px;font-size:12.5px;
   color:var(--text-2);font-weight:500;transition:all .16s var(--ease)
 }
 .fbtn:hover{background:var(--surface-2)}
@@ -248,7 +248,7 @@ td.wn{font-weight:600;color:var(--text)}
 .clist{columns:3;column-gap:8px}
 @media (max-width:1180px){.clist{columns:2}}
 @media (max-width:760px){.clist{columns:1}}
-.cm{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px 12px;
+.cm{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;
     overflow:hidden;break-inside:avoid;-webkit-column-break-inside:avoid;margin:0 0 8px}
 .cm .h{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);margin-bottom:4px;flex-wrap:wrap}
 .cm .h .who{color:var(--text-2);font-weight:600;font-size:12px}
@@ -260,7 +260,7 @@ td.wn{font-weight:600;color:var(--text)}
 .cm .more{font-size:11px;color:var(--blue);background:0;border:0;padding:3px 0 0}
 .cm .tags{margin-top:5px;display:flex;flex-wrap:wrap;gap:5px}
 .cm .pics{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
-.cm .pics img{width:88px;height:88px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
+.cm .pics img{width:88px;height:88px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
 .cm .pics img:hover{transform:translateY(-1px) scale(1.02);box-shadow:0 4px 14px rgba(0,0,0,.14)}
 .tg{font-size:11px;font-weight:600;background:var(--blue-tint);color:var(--blue);border:1px solid var(--blue-line);border-radius:6px;padding:1px 6px;cursor:pointer}
 .tg:hover{background:var(--blue-line)}
@@ -274,6 +274,16 @@ td.wn{font-weight:600;color:var(--text)}
 .note li{font-size:12.5px;color:var(--text-2);margin-bottom:5px;line-height:1.55}
 
 /* 提示条 */
+.loading{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--bg);color:var(--muted);font-size:13px;transition:opacity .28s var(--ease)}
+.loading.off{opacity:0;pointer-events:none}
+.spin{width:15px;height:15px;border:1.5px solid var(--line-2);border-top-color:var(--text);border-radius:50%;animation:spin .85s linear infinite;display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wn{font-weight:520}
+.wn.pic{display:inline-flex;align-items:center;gap:5px;font:inherit;font-weight:520;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.wn.pic svg{flex:none;color:var(--muted)}
+.wn.pic:hover{color:var(--blue)}
+.numtag{display:inline-block;font-family:var(--mono);font-size:11px;line-height:1.5;color:var(--text-2);background:var(--surface-2);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:4px;cursor:pointer;vertical-align:1px}
+.numtag:hover{border-color:var(--line-2);color:var(--text)}
 .toast{
   position:fixed;left:50%;transform:translateX(-50%) translateY(8px);bottom:24px;
   background:var(--text);color:var(--bg);font-size:12.5px;font-weight:500;padding:8px 15px;border-radius:20px;
@@ -296,7 +306,7 @@ td.wn{font-weight:600;color:var(--text)}
 .modal-head{display:flex;align-items:center;gap:9px;padding:13px 18px;border-bottom:1px solid var(--line);flex:0 0 auto}
 .modal-head .tagline{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .modal-head .of{font-size:11.5px;color:var(--muted-2);font-variant-numeric:tabular-nums}
-.modal-head .x{margin-left:auto;border:1px solid var(--line);background:var(--surface);border-radius:8px;
+.modal-head .x{margin-left:auto;border:1px solid var(--line);background:var(--surface);border-radius:10px;
   width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--muted);line-height:1}
 .modal-head .x:hover{background:var(--surface-2);color:var(--text)}
 .modal-body{overflow:auto;padding:18px}
@@ -340,7 +350,7 @@ td.wn{font-weight:600;color:var(--text)}
 .cm-modal-head .tagline{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .cm-modal-head .who2{font-size:13.5px;font-weight:600}
 .cm-modal-head .when{font-size:11.5px;color:var(--muted-2);font-variant-numeric:tabular-nums}
-.cm-modal-head .x{margin-left:auto;border:1px solid var(--line);background:var(--surface);border-radius:8px;
+.cm-modal-head .x{margin-left:auto;border:1px solid var(--line);background:var(--surface);border-radius:10px;
   width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--muted);line-height:1}
 .cm-modal-head .x:hover{background:var(--surface-2);color:var(--text)}
 .cm-modal-body{overflow:auto;padding:18px;font-size:14.5px;line-height:1.75;color:var(--text);
@@ -371,7 +381,7 @@ td.wn{font-weight:600;color:var(--text)}
 .sheet .d-body{overflow:auto}
 @media (min-width:1081px){.sheet,.sheet-back{display:none}}
 
-.kbd{display:inline-block;font-size:10px;font-family:var(--mono);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:4px;padding:1px 4px;color:var(--muted);margin:0 1px}
+.kbd{display:inline-block;font-size:10px;font-family:var(--mono);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:6px;padding:1px 4px;color:var(--muted);margin:0 1px}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:820px){
   .tb-inner{padding:9px 14px;gap:9px;flex-wrap:wrap}
@@ -412,6 +422,7 @@ td.wn{font-weight:600;color:var(--text)}
 </style>
 </head>
 <body>
+<div class="loading" id="loading" role="status" aria-live="polite"><span class="spin" aria-hidden="true"></span><span>正在载入数据</span></div>
 
 <header class="topbar">
   <div class="tb-inner">
@@ -462,7 +473,7 @@ td.wn{font-weight:600;color:var(--text)}
   </div>
 
   <section id="sec-works">
-    <div class="sec-head"><h2>作品</h2><span class="n">评论区提到的作品／系列</span><span class="sp">点画师名可跳到画师榜</span></div>
+    <div class="sec-head"><h2>作品</h2><span class="n">精选与评论区提到的作品</span><span class="sp">点作品名看配图 · 点画师名跳到画师榜</span></div>
     <table>
       <thead><tr><th style="width:30%">作品 / 系列</th><th style="width:22%">对应画师</th><th>评论里的说明</th></tr></thead>
       <tbody id="worksBody"></tbody>
@@ -492,7 +503,7 @@ td.wn{font-weight:600;color:var(--text)}
   </section>
 </main>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="查看评论图片"><img id="lbImg" alt=""><button class="lb-x" id="lbClose" aria-label="关闭">✕</button></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="查看评论图片"><img id="lbImg" alt="" referrerpolicy="no-referrer"><button class="lb-x" id="lbClose" aria-label="关闭">✕</button></div>
 
 <div class="cm-back" id="cmBack"></div>
 <aside class="cm-modal" id="cmModal" role="dialog" aria-modal="true" aria-label="评论原文">
@@ -531,7 +542,7 @@ td.wn{font-weight:600;color:var(--text)}
 <div class="toast" id="toast"></div>
 
 <script>
-const state = { data:null, q:'', sort:'mentions', sel:0, cat:'artist_rec', csort:'floor', limit:72, randOrder:null, bag:[], bagKey:'', lastRandom:null, sheet:false, followed:0 };
+const state = { data:null, q:'', sort:'mentions', sel:0, cat:'artist_rec', csort:'floor', limit:72, randOrder:null, bag:[], bagKey:'', lastRandom:null, sheet:false, followed:0, commentsReady:false };
 
 const $ = id => document.getElementById(id);
 let sortDD = null;
@@ -637,7 +648,7 @@ function renderStats(){
     <div class="stat"><div class="k">累计提及</div><div class="v">${d.stats.mentionCount}<span class="u">次</span></div></div>
     <div class="stat upd" id="statDelta"><div class="k">数据更新</div><div class="v">${esc((u.lastFetchAt||d.meta.fetchedAt).slice(5,16))}<span class="u">${deltaText(u)}</span></div><div class="k sub2">上次发布 ${esc((u.publishedAt||'').slice(5,16)) || '—'} · <b class="lk-inline">画师</b> / <b class="lk-inline">作品</b> 点击看新增</div></div>
 `;
-  const c = d.stats.categories, total = d.meta.totalCount, order = ['artist_rec','work_only','ask','chat','empty'];
+  const c = d.stats.categories, total = d.meta.totalCount, order = ['artist_rec','ask','chat','empty'];
   const bar = order.map(k => c[k] ? `<span style="width:${(c[k]/total*100).toFixed(2)}%;background:${CAT_COLOR[k]}"></span>` : '').join('');
   const legend = order.map(k => `<span><i style="background:${CAT_COLOR[k]}"></i>${CAT_LABEL[k]} <b>${c[k]||0}</b>　<span style="color:var(--muted-2)">${(c[k]/total*100).toFixed(0)}%</span></span>`).join('');
   $('dist').innerHTML = `<div class="distbar">${bar}</div><div class="distlegend">${legend}</div>`;
@@ -736,7 +747,7 @@ function closeSheet(){ state.sheet = false; $('sheet').classList.remove('on'); $
 
 /* ---------- 评论原文弹窗 ---------- */
 function commentByRpid(rpid){
-  return state.data.comments.find(c => String(c.rpid) === String(rpid));
+  return (state.data.comments || []).find(c => String(c.rpid) === String(rpid));
 }
 
 function openComment(rpid){
@@ -878,21 +889,49 @@ function closeDelta(){
 }
 
 /* ---------- 作品 ---------- */
+function workRows(){
+  const curated = (state.data.works || []).map(w => ({
+    title: w.title, artist: w.artist, note: w.note, pics: [], nums: []
+  }));
+  const fromComments = (state.data.workMentions || []).map(m => {
+    const all = m.works || [];
+    const nums = all.filter(x => /^\d+$/.test(String(x)));
+    const named = all.filter(x => !/^\d+$/.test(String(x)));
+    return {
+      title: named.length ? named.join('、') : '未知作品',
+      artist: m.resolved || '（未点名）',
+      note: m.desc || '',
+      pics: (m.pictures || []).map(p => p.src).filter(Boolean),
+      nums,
+    };
+  });
+  return [...curated, ...fromComments];
+}
 function renderWorks(){
-  $('worksBody').innerHTML = state.data.works.map(w=>`
-    <tr><td class="wn">${esc(w.title)}</td>
-    <td><span class="lk" data-a="${esc(w.artist)}">${esc(w.artist)}</span></td>
-    <td>${esc(w.note)}</td></tr>`).join('');
+  const rows = workRows();
+  $('worksBody').innerHTML = rows.map(r => {
+    const tags = r.nums.map(n => `<button class="numtag" data-copy="${esc(n)}" title="点击复制编号">${esc(n)}</button>`).join('');
+    const title = r.pics.length
+      ? `<button class="wn pic" data-lb="${esc(r.pics[0])}" title="点击查看评论配图"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><rect x="1.9" y="3.3" width="12.2" height="9.4" rx="2.2" stroke="currentColor" stroke-width="1.3"/><circle cx="5.7" cy="6.9" r="1.05" fill="currentColor"/><path d="M2.6 11.5l3.3-2.9 2.6 2.2 2.1-1.7 2.9 2.4" stroke="currentColor" stroke-width="1.1"/></svg>${esc(r.title)}</button>`
+      : `<span class="wn">${esc(r.title)}</span>`;
+    return `<tr><td>${title}${tags}</td>
+    <td><span class="lk" data-a="${esc(r.artist)}">${esc(r.artist)}</span></td>
+    <td>${esc(r.note)}</td></tr>`;
+  }).join('');
   $('worksBody').querySelectorAll('[data-a]').forEach(el => el.onclick = () => {
     const n = el.dataset.a;
     if (!state.data.artists.some(a=>a.name===n)) return toast('该作品未点名画师，画师榜中无对应条目');
     jumpToArtist(n);
   });
+  $('worksBody').querySelectorAll('[data-lb]').forEach(el => el.onclick = () => {
+    $('lbImg').src = el.dataset.lb; $('lb').classList.add('show');
+  });
+  $('worksBody').querySelectorAll('[data-copy]').forEach(el => el.onclick = () => copyText(el.dataset.copy, el));
 }
 
 /* ---------- 评论 ---------- */
 function renderFilters(){
-  const c = state.data.stats.categories, order = ['artist_rec','work_only','ask','chat','empty'];
+  const c = state.data.stats.categories, order = ['artist_rec','ask','chat','empty'];
   $('filters').innerHTML = order.map(k => `<button class="fbtn" data-cat="${k}" aria-pressed="${state.cat===k}">${CAT_LABEL[k]} ${c[k]||0}</button>`).join('');
   $('filters').querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { state.cat = b.dataset.cat; state.limit = 72; renderFilters(); renderComments(); });
 }
@@ -922,6 +961,11 @@ function sortComments(list){
 }
 
 function renderComments(){
+  if (!state.commentsReady && !(state.data.comments || []).length){
+    $('clist').innerHTML = '<div class="d-empty">正在载入评论…</div>';
+    $('loadMore').style.display = 'none';
+    return;
+  }
   const list = sortComments(state.data.comments.filter(c => c.category === state.cat));
   const shown = list.slice(0, state.limit);
   $('clist').innerHTML = shown.map((c,i)=>`
@@ -934,7 +978,7 @@ function renderComments(){
         ${c.artists.length?`<button class="cp" data-cp="${i}">复制画师名 ${c.artists.length}</button>`:''}
       </div>
       <div class="t">${esc(c.content)}</div>
-      ${c.pictures && c.pictures.length ? `<div class="pics">${c.pictures.map(p=>`<img loading="lazy" src="${esc(p.src)}" alt="评论配图" data-lb="${esc(p.src)}">`).join('')}</div>` : ''}
+      ${c.pictures && c.pictures.length ? `<div class="pics">${c.pictures.map(p=>`<img loading="lazy" src="${esc(p.src)}" alt="评论配图" referrerpolicy="no-referrer" data-lb="${esc(p.src)}">`).join('')}</div>` : ''}
       ${c.content.length > 90 ? `<button class="more" data-more="${i}">展开全部</button>` : ''}
       <div class="tags">
         ${c.artists.map(a=>`<span class="tg" data-a="${esc(a.artist)}">${esc(a.artist)}${a.written&&a.written!==a.artist?'（'+esc(a.written)+'）':''}</span>`).join('')}
@@ -974,7 +1018,7 @@ function renderAbout(){
   </ul></div>
   <div class="note"><h3>分类口径</h3><ul>
     <li>画师推荐：正文直接点名了画师（含日文名、中文名、罗马音、昵称）</li>
-    <li>推荐作品（未点名）：只报作品名或配图描述；若楼中楼补出画师名，画师计入画师榜</li>
+    <li>推荐作品：只报作品名、编号或配图；作品统一列在上方作品表，补出的画师计入画师榜</li>
     <li>求推荐 / 提问：求车牌、问作者名、求推荐</li>
     <li>普通评论：感慨、玩梗、点评平台，未针对具体画师</li>
     <li>无实质内容：@某人、表情、单字、纯数字</li>
@@ -994,8 +1038,8 @@ function init(){
   $('q').oninput = e => { state.q = e.target.value; state.sel = 0; renderRows(); };
   sortDD = makeDropdown($('sortDD'), [
     {v:'mentions', label:'按提及次数'},
-    {v:'hot', label:'加权热度（提及+点赞）'},
     {v:'likes', label:'按点赞数'},
+    {v:'hot', label:'综合热度'},
     {v:'users', label:'按推荐人数'},
     {v:'name', label:'按名称'},
     {v:'random', label:'随机顺序'},
@@ -1021,8 +1065,8 @@ function init(){
   $('copyAllNames').onclick = e => copyText(visibleArtists().map(a=>a.name).join('\n'), e.currentTarget);
   $('copyAllList').onclick = e => copyText('B站评论区画师推荐榜\n' + visibleArtists().map((a,i)=>`${i+1}. ${a.name}（提及 ${a.mentions} 次 / ${a.users} 人推荐${a.aliases.length?'；别名 '+a.aliases.join(' / '):''}）`).join('\n'), e.currentTarget);
   $('loadMore').onclick = () => { state.limit += 96; renderComments(); };
-  $('copyWorkArtists').onclick = e => copyText([...new Set(state.data.works.map(w=>w.artist).filter(n=>n && !n.startsWith('（')))].join('\n'), e.currentTarget);
-  $('copyWorks').onclick = e => copyText('作品\t画师\t说明\n' + state.data.works.map(w=>`${w.title}\t${w.artist}\t${w.note}`).join('\n'), e.currentTarget);
+  $('copyWorkArtists').onclick = e => copyText([...new Set(workRows().map(w=>w.artist).filter(n=>n && !n.startsWith('（')))].join('\n'), e.currentTarget);
+  $('copyWorks').onclick = e => copyText('作品\t画师\t说明\n' + workRows().map(w=>`${w.title}\t${w.artist}\t${w.note}`).join('\n'), e.currentTarget);
   $('sheetBack').onclick = closeSheet;
   const anchors = [...document.querySelectorAll('.anchors a')];
   anchors.forEach(a => a.onclick = ev => {
@@ -1055,11 +1099,30 @@ function loadData(){
     .then(r => { if (!r.ok) throw new Error('data.json ' + r.status); return r.json(); })
     .catch(() => fetch('/api/data').then(r => r.json()));
 }
+function loadComments(){
+  return fetch('comments.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('comments.json ' + r.status); return r.json(); })
+    .then(j => j.comments || []);
+}
+function hideLoading(){
+  const el = $('loading');
+  if (el){ el.classList.add('off'); setTimeout(() => el.remove(), 320); }
+}
 loadData().then(d => {
+  d.comments = [];
   state.data = d;
   d.artists.forEach(a => a.notes = a.notes || []);
   init();
-}).catch(err => { $('rows').innerHTML = '<div class="d-empty">数据加载失败：' + esc(err.message) + '</div>'; });
+  hideLoading();
+  loadComments().then(list => {
+    state.data.comments = list;
+    state.commentsReady = true;
+    renderComments();
+  }).catch(() => { state.commentsReady = true; renderComments(); });
+}).catch(err => {
+  hideLoading();
+  $('rows').innerHTML = '<div class="d-empty">数据加载失败：' + esc(err.message) + '</div>';
+});
 </script>
 </body>
 </html>

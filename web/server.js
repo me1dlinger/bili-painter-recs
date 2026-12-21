@@ -12,6 +12,7 @@ const os = require('os');
 const PORT = Number(process.argv[2] || process.env.PORT || 8787);
 const ROOT = __dirname;
 const DATA = path.join(ROOT, '..', 'data.json');
+const COMMENTS = path.join(ROOT, '..', 'comments.json');
 const PUBLIC = path.join(ROOT, 'public');
 
 const MIME = {
@@ -37,9 +38,23 @@ const server = http.createServer((req, res) => {
   if (url === '/api/data') {
     fs.readFile(DATA, (err, buf) => {
       if (err) return send(res, 500, JSON.stringify({ error: String(err) }), MIME['.json']);
-      send(res, 200, buf, MIME['.json']);
+      // 评论单独成包，本地接口按原样合并，保持与线上结构一致
+      fs.readFile(COMMENTS, (e2, b2) => {
+        if (!e2) {
+          try {
+            const d = JSON.parse(buf.toString('utf8'));
+            d.comments = JSON.parse(b2.toString('utf8')).comments || [];
+            return send(res, 200, JSON.stringify(d), MIME['.json']);
+          } catch (_) { /* 落回原始 data.json */ }
+        }
+        send(res, 200, buf, MIME['.json']);
+      });
     });
     return;
+  }
+  if (url === '/comments.json') {
+    return fs.readFile(COMMENTS, (err, buf) =>
+      err ? send(res, 500, '{"comments":[]}', MIME['.json']) : send(res, 200, buf, MIME['.json']));
   }
   if (url === '/data.json') {          // 静态托管时 data.json 与 index.html 同目录
     return fs.readFile(DATA, (err, buf) =>
