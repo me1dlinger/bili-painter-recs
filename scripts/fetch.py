@@ -81,6 +81,17 @@ def slim(r, is_sub=False, root=0):
         "ctime": r.get("ctime", 0),
         "isSub": is_sub,
     }
+    # 评论图片：转 https（GitHub Pages 是 https，http 图片会被浏览器拦截）
+    pics = []
+    for p in (c.get("pictures") or []):
+        src = (p.get("img_src") or "").strip()
+        if not src:
+            continue
+        if src.startswith("http://"):
+            src = "https://" + src[len("http://"):]
+        pics.append({"src": src, "w": p.get("img_width", 0), "h": p.get("img_height", 0)})
+    if pics:
+        rec["pictures"] = pics
     if is_sub:
         rec["root"] = root
     return rec
@@ -207,6 +218,10 @@ async def main():
                 updated += 1
             if old.get("content") != c["content"]:
                 old["content"] = c["content"]
+            # 补图片（老数据没有 pictures 字段 / 图片变化时更新）
+            if c.get("pictures") and old.get("pictures") != c.get("pictures"):
+                old["pictures"] = c["pictures"]
+                updated += 1
     store = dict(sorted(store.items(), key=lambda kv: kv[1].get("ctime", 0)))
     # ---------- 评论总数硬上限：超过 CAP 的部分丢弃、不入库 ----------
     # 保留按 ctime 升序的前 CAP 条（历史优先），本轮多出来的新评论直接不收录，

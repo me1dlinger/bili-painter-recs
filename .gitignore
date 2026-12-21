@@ -6,3 +6,4 @@ __pycache__/
 store/local.json
 store/review_input.json
 store/update.lock
+store/login/
