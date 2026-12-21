@@ -227,6 +227,8 @@ def _update_meta(out_stats, artist_names, work_items):
         "lastFetchAt": f.get("at", ""),
         "lastFetchNew": f.get("newComments", 0),
         "publishedAt": pub.get("at", ""),
+        # 最近一次「画师/作品口径」真正有变化的发布时刻；无内容更新时沿用旧值
+        "lastContentAt": pub.get("contentAt") or pub.get("at", ""),
         "delta": {"comments": d_comments, "artists": d_artists, "mentions": d_mentions},
         "newArtists": new_artists,
         "newWorks": new_works,

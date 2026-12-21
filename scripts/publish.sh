@@ -12,13 +12,26 @@ import json, datetime, os
 d = json.load(open("data.json", encoding="utf-8"))
 sp = "store/state.json"
 st = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+old = st.get("published", {})
+now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+names = [a["name"] for a in d["artists"]]
+titles = [w["title"] for w in d["works"]]
+# 画师/作品口径是否真的变了（评论数变化不算内容更新）
+changed = (
+    set(old.get("artistNames") or []) != set(names)
+    or set(old.get("workTitles") or []) != set(titles)
+    or old.get("artists") != len(names)
+    or old.get("mentions") != d["stats"]["mentionCount"]
+)
+content_at = now if changed else (old.get("contentAt") or old.get("at") or now)
 st["published"] = {
-    "at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+    "at": now,
+    "contentAt": content_at,
     "comments": d["meta"]["totalCount"],
-    "artists": d["stats"]["artistCount"],
+    "artists": len(names),
     "mentions": d["stats"]["mentionCount"],
-    "artistNames": [a["name"] for a in d["artists"]],
-    "workTitles": [w["title"] for w in d["works"]],
+    "artistNames": names,
+    "workTitles": titles,
 }
 json.dump(st, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("发布快照:", st["published"])
