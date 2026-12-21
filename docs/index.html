@@ -340,7 +340,7 @@ td.wn{font-weight:600;color:var(--text)}
 .cm-back{position:fixed;inset:0;background:rgba(0,0,0,.4);opacity:0;pointer-events:none;
   transition:opacity .18s var(--ease);z-index:92}
 .cm-back.on{opacity:1;pointer-events:auto}
-.cm-modal{position:fixed;z-index:96;left:50%;top:50%;width:min(620px,calc(100vw - 32px));
+.cm-modal{position:fixed;z-index:96;left:50%;top:50%;width:min(760px,calc(100vw - 32px));
   max-height:min(80vh,700px);background:var(--surface);border:1px solid var(--line);border-radius:18px;
   box-shadow:0 24px 70px rgba(0,0,0,.3);display:flex;flex-direction:column;overflow:hidden;
   opacity:0;pointer-events:none;transform:translate(-50%,-47%) scale(.975);
@@ -354,10 +354,27 @@ td.wn{font-weight:600;color:var(--text)}
   width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--muted);line-height:1}
 .cm-modal-head .x:hover{background:var(--surface-2);color:var(--text)}
 .cm-modal-body{overflow:auto;padding:18px;font-size:14.5px;line-height:1.75;color:var(--text);
-  white-space:pre-wrap;word-break:break-word}
+  word-break:break-word;overscroll-behavior:contain}
 .cm-modal-foot{display:flex;gap:8px;padding:12px 18px;border-top:1px solid var(--line);flex-wrap:wrap;
   background:var(--surface-2);flex:0 0 auto}
 .ev,.r-ev{cursor:pointer;transition:background .14s var(--ease);border-radius:0 6px 6px 0}
+.cm{cursor:pointer}
+/* 评论树 */
+.cmt-main{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.cmt-sub{border-left:2px solid var(--blue-line);padding:2px 0 2px 13px;margin-top:10px}
+.cmt-sub.focus{border-left-color:var(--blue);background:var(--blue-tint);border-radius:0 10px 10px 0;padding-right:10px;padding-bottom:6px}
+.cmt-h{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);flex-wrap:wrap;margin-bottom:4px}
+.cmt-h b{color:var(--text-2);font-size:12px;font-weight:600}
+.cmt-h .ro{color:var(--muted-2);font-variant-numeric:tabular-nums}
+.cmt-t{font-size:13px;line-height:1.68;color:var(--text-2);word-break:break-word}
+.cmt-main .cmt-t{color:var(--text);font-size:13.5px}
+.cmt-pics{margin-top:7px;display:flex;flex-wrap:wrap;gap:6px}
+.cmt-pics img{width:96px;height:96px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in}
+.cmt-more{margin-top:14px;text-align:center}
+.cmt-end{margin-top:14px;font-size:11px;color:var(--muted-2);text-align:center}
+.d-pics{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.d-pics img{width:98px;height:98px;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);cursor:zoom-in;transition:transform .15s var(--ease)}
+.d-pics img:hover{transform:translateY(-1px) scale(1.02)}
 .ev:hover,.r-ev:hover{background:var(--surface-2)}
 .ev .hint2,.r-ev .hint2{font-size:10.5px;color:var(--muted-2);margin-left:auto}
 @media (max-width:820px){
@@ -542,7 +559,7 @@ td.wn{font-weight:600;color:var(--text)}
 <div class="toast" id="toast"></div>
 
 <script>
-const state = { data:null, q:'', sort:'mentions', sel:0, cat:'artist_rec', csort:'floor', limit:72, randOrder:null, bag:[], bagKey:'', lastRandom:null, sheet:false, followed:0, commentsReady:false };
+const state = { data:null, q:'', sort:'mentions', sel:0, cat:'artist_rec', csort:'floor', limit:72, randOrder:null, bag:[], bagKey:'', lastRandom:null, sheet:false, followed:0, commentsReady:false, cmTree:null, cmShown:20, restoreY:0 };
 
 const $ = id => document.getElementById(id);
 let sortDD = null;
@@ -614,7 +631,7 @@ function toast(msg){
 
 function closeLightbox(){ const lb = $('lb'); if (lb) lb.classList.remove('show'); const im = $('lbImg'); if (im) im.src = ''; }
 
-const CAT_LABEL = { artist_rec:'画师推荐', work_only:'推荐作品（未点名）', ask:'求推荐 / 提问', chat:'普通评论', empty:'无实质内容' };
+const CAT_LABEL = { artist_rec:'画师推荐', pics:'带图', work_only:'推荐作品（未点名）', ask:'求推荐 / 提问', chat:'普通评论', empty:'无实质内容' };
 const CAT_COLOR = { artist_rec:'var(--blue)', work_only:'var(--teal)', ask:'var(--orange)', chat:'var(--gray)', empty:'var(--line-2)' };
 
 function shuffle(a){
@@ -685,9 +702,19 @@ function syncRows(){
   if (el) el.scrollIntoView({ block:'nearest' });
 }
 
+function artistPics(a){
+  const seen = new Set(), out = [];
+  const rp = new Set((a.evidence || []).map(e => String(e.rpid == null ? '' : e.rpid)).filter(Boolean));
+  (state.data.comments || []).forEach(c => {
+    if (!rp.has(String(c.rpid))) return;
+    (c.pictures || []).forEach(p => { if (p.src && !seen.has(p.src)){ seen.add(p.src); out.push(p); } });
+  });
+  return out;
+}
 function detailHTML(a){
   if (!a) return '<div class="d-empty">没有匹配的画师，换个关键词试试。</div>';
   const ws = worksOf(a.name);
+  const pics = artistPics(a);
   return `
   <div class="d-head">
     <div class="d-name">${esc(a.name)}</div>
@@ -706,6 +733,7 @@ function detailHTML(a){
   <div class="d-body">
     ${a.lowConfidence ? '<p class="d-label">提示</p><div class="chip" style="color:var(--orange);border-color:var(--orange)">低置信：该名字疑似社团名或简称，请自行核对</div>' : ''}
     ${ws.length ? `<p class="d-label${a.lowConfidence?' mt':''}">评论里提到的作品</p><div class="chips">${ws.map(w=>`<span class="chip work" data-work="${esc(w.title)}">${esc(w.title)}</span>`).join('')}</div>` : ''}
+    ${pics.length ? `<p class="d-label mt">相关评论配图（${pics.length}）</p><div class="d-pics">${pics.map(p => `<img loading="lazy" src="${esc(p.src)}" alt="评论配图" referrerpolicy="no-referrer" data-lb="${esc(p.src)}">`).join('')}</div>` : ''}
     ${a.notes.length ? `<p class="d-label mt">评论里的评价（${a.notes.length}）</p><ul class="tips">${a.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>` : ''}
     <p class="d-label mt">原始评论证据（${a.evidence.length}）</p>
     ${a.evidence.map(e=>`
@@ -730,6 +758,9 @@ function bindCopy(root){
     const w = state.data.works.find(x => x.title === b.dataset.work);
     if (w) jumpToArtist(w.artist);
   });
+  root.querySelectorAll('[data-lb]').forEach(img => img.onclick = () => {
+    $('lbImg').src = img.dataset.lb; $('lb').classList.add('show');
+  });
 }
 
 function jumpToArtist(name){
@@ -750,41 +781,108 @@ function commentByRpid(rpid){
   return (state.data.comments || []).find(c => String(c.rpid) === String(rpid));
 }
 
-function openComment(rpid){
-  const c = commentByRpid(rpid);
-  if (!c){ toast('找不到这条评论的原文'); return; }
+function buildCommentTree(c){
+  const all = state.data.comments || [];
+  const main = c.isSub ? (all.find(x => !x.isSub && String(x.rootNo) === String(c.rootNo)) || c) : c;
+  const subs = all.filter(x => x.isSub && String(x.rootNo) === String(main.rootNo))
+    .sort((a,b) => (a.ctime||0) - (b.ctime||0) || (a.like||0) - (b.like||0));
+  return { main, subs, focus: String(c.rpid) };
+}
+
+function treeCard(c, cls){
+  const pics = (c.pictures || []).length
+    ? `<div class="cmt-pics">${c.pictures.map(p => `<img loading="lazy" src="${esc(p.src)}" alt="评论配图" referrerpolicy="no-referrer" data-lb="${esc(p.src)}">`).join('')}</div>`
+    : '';
+  const arts = (c.artists || []).map(a => `<span class="tg" data-cmt-art="${esc(a.artist)}">${esc(a.artist)}</span>`).join('');
+  return `<div class="${cls}">
+    <div class="cmt-h">
+      <span class="ro">#${c.rootNo}</span><b>${esc(c.user)}</b>
+      <span>${fmtTime(c.ctime)}</span><span>赞 ${c.like}</span>
+      <span class="pill">${c.isSub ? '楼中楼' : '一级评论'}</span>
+      ${c.isSub && c.rootUser ? `<span>回复 @${esc(c.rootUser)}</span>` : ''}
+      ${arts}
+    </div>
+    <div class="cmt-t">${esc(c.content)}</div>
+    ${pics}
+  </div>`;
+}
+
+function bindTreeEvents(){
+  const body = $('cmBody');
+  body.querySelectorAll('[data-lb]').forEach(img => img.onclick = () => { $('lbImg').src = img.dataset.lb; $('lb').classList.add('show'); });
+  body.querySelectorAll('[data-cmt-art]').forEach(b => b.onclick = () => { closeComment(); jumpToArtist(b.dataset.cmtArt); });
+}
+
+function treeTail(t){
+  const total = t.subs.length, shown = Math.min(state.cmShown, total);
+  if (!total) return '<div class="cmt-end">这条评论暂无回复</div>';
+  if (shown >= total) return `<div class="cmt-end">共 ${total} 条回复</div>`;
+  return `<div class="cmt-more"><button class="btn" id="cmMore">加载更多回复（还有 ${total - shown} 条）</button></div>`;
+}
+
+function bindCmMore(){
+  const b = $('cmMore');
+  if (b) b.onclick = () => appendMoreReplies();
+}
+
+function appendMoreReplies(){
+  const t = state.cmTree; if (!t) return;
+  const total = t.subs.length;
+  if (state.cmShown >= total) return;
+  const next = t.subs.slice(state.cmShown, state.cmShown + 20);
+  state.cmShown += next.length;
+  const listEl = $('cmBody').querySelector('.cmt-list');
+  if (!listEl) return;
+  listEl.insertAdjacentHTML('beforeend', next.map(s => treeCard(s, 'cmt-sub' + (String(s.rpid) === t.focus ? ' focus' : ''))).join(''));
+  bindTreeEvents();
+  const tail = $('cmBody').querySelector('.cmt-more, .cmt-end');
+  if (tail) tail.outerHTML = treeTail(t);
+  bindCmMore();
+}
+
+function renderCommentTree(){
+  const t = state.cmTree; if (!t) return;
+  const total = t.subs.length;
+  const shown = t.subs.slice(0, state.cmShown);
   $('cmHead').innerHTML = `
     <span class="tagline">评论原文</span>
-    <span class="who2">${esc(c.user)}</span>
-    <span class="when">${fmtTime(c.ctime)} · 赞 ${c.like}</span>
+    <span class="who2">${esc(t.main.user)}</span>
+    <span class="when">#${t.main.rootNo} · ${total + 1} 条 · ${fmtTime(t.main.ctime)}</span>
     <button class="x" id="cmClose" aria-label="关闭">✕</button>`;
-  $('cmBody').innerHTML = esc(c.content);
-  const art = (c.artists || []).map(a => `<span class="tg" data-cmt-art="${esc(a.artist)}">${esc(a.artist)}</span>`).join('');
+  $('cmBody').innerHTML = treeCard(t.main, 'cmt-main')
+    + (total ? `<div class="cmt-list">${shown.map(s => treeCard(s, 'cmt-sub' + (String(s.rpid) === t.focus ? ' focus' : ''))).join('')}</div>` : '')
+    + treeTail(t);
   $('cmFoot').innerHTML = `
-    <button class="btn primary" id="cmCopy">复制原文</button>
-    ${c.isSub && c.rootUser ? `<button class="btn" id="cmRoot">看主楼评论</button>` : ''}
+    <button class="btn primary" id="cmCopyRoot">复制主楼原文</button>
     <button class="btn" id="cmLocate2">在评论列表里定位</button>
     <span style="font-size:11.5px;color:var(--muted);align-self:center;margin-left:auto">
-      #${c.rootNo}${c.isSub ? ' 楼中楼' : ' 一级评论'}${c.category ? ' · ' + esc(CAT_LABEL[c.category] || '') : ''}
+      #${t.main.rootNo} · 一级评论下有 ${total} 条回复
     </span>`;
-  if (art) $('cmBody').insertAdjacentHTML('beforeend',
-    `<div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)"><div class="r-sec" style="margin-top:0">这条里点到的画师</div><div class="chips">${art}</div></div>`);
   $('cmClose').onclick = closeComment;
-  $('cmCopy').onclick = e => copyText(c.content, e.currentTarget);
-  if ($('cmRoot')) $('cmRoot').onclick = () => { closeComment(); toast('主楼：#' + c.rootNo + ' ' + c.rootUser); };
+  $('cmCopyRoot').onclick = e => copyText(t.main.content, e.currentTarget);
   $('cmLocate2').onclick = () => {
     closeComment();
-    state.cat = c.category || 'artist_rec'; state.limit = 999;
+    state.cat = t.main.category || 'artist_rec'; state.limit = 999;
     renderFilters(); renderComments();
-    const el = document.querySelector(`[data-content-rpid="${c.rpid}"]`);
-    if (el){ el.scrollIntoView({ block:'center', behavior:'smooth' }); el.style.outline = '2px solid var(--blue)'; setTimeout(()=>el.style.outline='', 1800); }
+    const el = document.querySelector(`[data-content-rpid="${esc(String(t.main.rpid))}"]`);
+    if (el){ el.scrollIntoView({ block: 'center', behavior: 'smooth' }); el.style.outline = '2px solid var(--blue)'; setTimeout(() => el.style.outline = '', 1800); }
   };
-  $('cmBody').querySelectorAll('[data-cmt-art]').forEach(b => b.onclick = () => {
-    closeComment(); jumpToArtist(b.dataset.cmtArt);
-  });
+  bindTreeEvents();
+  bindCmMore();
+  const body = $('cmBody');
+  body.onscroll = () => { if (body.scrollTop + body.clientHeight >= body.scrollHeight - 90) appendMoreReplies(); };
+}
+
+function openComment(rpid){
+  const c = commentByRpid(rpid);
+  if (!c){ toast('这条评论还没载入，稍等一下再点'); return; }
+  state.cmTree = buildCommentTree(c);
+  state.cmShown = 20;
+  renderCommentTree();
   $('cmModal').classList.add('on');
   $('cmBack').classList.add('on');
 }
+
 function closeComment(){
   $('cmModal').classList.remove('on');
   $('cmBack').classList.remove('on');
@@ -890,9 +988,13 @@ function closeDelta(){
 
 /* ---------- 作品 ---------- */
 function workRows(){
-  const curated = (state.data.works || []).map(w => ({
-    title: w.title, artist: w.artist, note: w.note, pics: [], nums: []
+  const cmts = (state.data.comments || []).filter(c => !c.isSub && (c.pictures || []).length);
+  const byRpid = {};
+  (state.data.artists || []).forEach(a => (a.evidence || []).forEach(e => {
+    const k = String(e.rpid == null ? '' : e.rpid);
+    if (k) (byRpid[k] = byRpid[k] || []).push(a.name);
   }));
+  const curated = (state.data.works || []).map(w => ({ title: w.title, artist: w.artist, note: w.note, pics: [], nums: [], rpid: '' }));
   const fromComments = (state.data.workMentions || []).map(m => {
     const all = m.works || [];
     const nums = all.filter(x => /^\d+$/.test(String(x)));
@@ -903,9 +1005,38 @@ function workRows(){
       note: m.desc || '',
       pics: (m.pictures || []).map(p => p.src).filter(Boolean),
       nums,
+      rpid: String(m.rpid || ''),
     };
   });
-  return [...curated, ...fromComments];
+  const rows = [...curated, ...fromComments];
+  const seen = new Set(fromComments.map(r => r.rpid).filter(Boolean));
+  const extra = [];
+  // 带图评论：正文能对上作品名的，把图补到对应作品行；对不上却带图的，单独列一行「未知作品」
+  cmts.forEach(c => {
+    const key = String(c.rpid);
+    const srcs = (c.pictures || []).map(p => p.src).filter(Boolean);
+    if (!srcs.length) return;
+    if (seen.has(key)) return;
+    const content = String(c.content || '').replace(/\s+/g, '');
+    const hits = rows.filter(r => {
+      if (!r.title || r.title === '未知作品') return false;
+      const base = String(r.title).split(/[（(]/)[0].split(/[／/]/)[0].replace(/\s+/g, '').trim();
+      return base.length >= 2 && content.includes(base);
+    });
+    if (hits.length){
+      hits.forEach(r => { r.pics = r.pics.concat(srcs); });
+    } else {
+      extra.push({
+        title: '未知作品',
+        artist: (byRpid[key] || []).join(' / ') || '（未点名）',
+        note: String(c.content || '').replace(/\s+/g, ' ').slice(0, 60),
+        pics: srcs,
+        nums: [],
+        rpid: key,
+      });
+    }
+  });
+  return [...rows, ...extra];
 }
 function renderWorks(){
   const rows = workRows();
@@ -931,8 +1062,9 @@ function renderWorks(){
 
 /* ---------- 评论 ---------- */
 function renderFilters(){
-  const c = state.data.stats.categories, order = ['artist_rec','ask','chat','empty'];
-  $('filters').innerHTML = order.map(k => `<button class="fbtn" data-cat="${k}" aria-pressed="${state.cat===k}">${CAT_LABEL[k]} ${c[k]||0}</button>`).join('');
+  const c = state.data.stats.categories, order = ['artist_rec','pics','ask','chat','empty'];
+  const picCount = (state.data.comments || []).filter(x => !x.isSub && (x.pictures || []).length).length;
+  $('filters').innerHTML = order.map(k => `<button class="fbtn" data-cat="${k}" aria-pressed="${state.cat===k}">${CAT_LABEL[k]} ${k === 'pics' ? picCount : (c[k]||0)}</button>`).join('');
   $('filters').querySelectorAll('[data-cat]').forEach(b => b.onclick = () => { state.cat = b.dataset.cat; state.limit = 72; renderFilters(); renderComments(); });
 }
 function deltaText(u){
@@ -941,6 +1073,23 @@ function deltaText(u){
   if (dd.artists) parts.push((dd.artists > 0 ? '+' : '') + dd.artists + ' 位画师');
   if (dd.mentions) parts.push((dd.mentions > 0 ? '+' : '') + dd.mentions + ' 次提及');
   return parts.length ? '相对上次 ' + parts.join(' · ') : '';
+}
+
+function debounce(fn, ms){ let t = 0; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
+function saveView(){
+  try { sessionStorage.setItem('bp_view', JSON.stringify({ cat: state.cat, csort: state.csort, sort: state.sort, q: state.q, limit: state.limit, y: window.scrollY })); } catch (e) {}
+}
+function restoreView(){
+  try {
+    const v = JSON.parse(sessionStorage.getItem('bp_view') || 'null');
+    if (!v) return 0;
+    if (v.cat) state.cat = v.cat;
+    if (v.csort) state.csort = v.csort;
+    if (v.sort) state.sort = v.sort;
+    if (typeof v.q === 'string') state.q = v.q;
+    if (v.limit) state.limit = v.limit;
+    return v.y || 0;
+  } catch (e) { return 0; }
 }
 
 function fmtTime(t){
@@ -964,7 +1113,10 @@ function renderComments(){
     $('loadMore').style.display = 'none';
     return;
   }
-  const list = sortComments(state.data.comments.filter(c => c.category === state.cat));
+  const pool = state.cat === 'pics'
+    ? (state.data.comments || []).filter(c => !c.isSub && (c.pictures || []).length)
+    : state.data.comments.filter(c => c.category === state.cat);
+  const list = sortComments(pool);
   const shown = list.slice(0, state.limit);
   $('clist').innerHTML = shown.map((c,i)=>`
     <article class="cm" data-cm="${i}" data-content-rpid="${esc(String(c.rpid||''))}">
@@ -990,7 +1142,11 @@ function renderComments(){
     const c = shown[Number(b.dataset.cp)];
     copyText([...new Set(c.artists.map(x=>x.artist))].join('\n'), b);
   });
-  root.querySelectorAll('[data-a]').forEach(el => el.onclick = () => jumpToArtist(el.dataset.a));
+  root.querySelectorAll('[data-a]').forEach(el => el.onclick = ev => { ev.stopPropagation(); jumpToArtist(el.dataset.a); });
+  root.querySelectorAll('[data-cm]').forEach(el => el.onclick = ev => {
+    if (ev.target.closest('button')) return;
+    openComment(el.dataset.contentRpid);
+  });
   root.querySelectorAll('[data-lb]').forEach(img => img.onclick = () => { $('lbImg').src = img.dataset.lb; $('lb').classList.add('show'); });
   $('loadMore').style.display = state.limit < list.length ? '' : 'none';
   $('loadMore').textContent = `显示更多（还有 ${Math.max(0, list.length - state.limit)} 条）`;
@@ -1032,6 +1188,8 @@ function renderAbout(){
 
 /* ---------- 事件 ---------- */
 function init(){
+  state.restoreY = restoreView();
+  if (state.q) $('q').value = state.q;
   renderStats(); renderRows(); renderWorks(); renderFilters(); renderComments(); renderAbout();
   $('q').oninput = e => { state.q = e.target.value; state.sel = 0; renderRows(); };
   sortDD = makeDropdown($('sortDD'), [
@@ -1090,6 +1248,9 @@ function init(){
     }
     else if ($('modal').classList.contains('on') && (ev.key === 'ArrowRight' || ev.key === 'r' || ev.key === 'R')){ ev.preventDefault(); openRandom(); }
   });
+  window.addEventListener('scroll', debounce(saveView, 220));
+  window.addEventListener('beforeunload', saveView);
+  if (state.restoreY) setTimeout(() => window.scrollTo({ top: state.restoreY }), 180);
 }
 
 function loadData(){
@@ -1115,8 +1276,9 @@ loadData().then(d => {
   loadComments().then(list => {
     state.data.comments = list;
     state.commentsReady = true;
-    renderComments();
-  }).catch(() => { state.commentsReady = true; renderComments(); });
+    renderComments(); renderFilters(); renderWorks(); renderDetail();
+    if (state.restoreY) setTimeout(() => window.scrollTo({ top: state.restoreY }), 80);
+  }).catch(() => { state.commentsReady = true; renderComments(); renderFilters(); renderWorks(); });
 }).catch(err => {
   hideLoading();
   $('rows').innerHTML = '<div class="d-empty">数据加载失败：' + esc(err.message) + '</div>';
