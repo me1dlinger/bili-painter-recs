@@ -1,808 +1,362 @@
 {
- "generatedAt": "2026-11-26 19:30:00",
+ "generatedAt": "2026-12-21 09:45:42",
  "comments": {
-  "325119409200": {
+  "325593159568": {
    "category": "chat",
    "artists": [],
    "works": [],
-   "reason": "闲聊，未点名画师",
+   "reason": "单字「USA」，无明确画师指向",
    "mentions": []
   },
-  "321075634865": {
+  "321441791505": {
    "category": "chat",
    "artists": [],
    "works": [],
-   "reason": "闲聊，未点名画师",
+   "reason": "@人闲聊",
    "mentions": []
   },
-  "320451971409": {
+  "326366706656": {
+   "category": "artist_rec",
+   "artists": [
+    "パニックアメリカ"
+   ],
+   "works": [],
+   "reason": "点名推荐 パニックアメリカ",
+   "mentions": [
+    {
+     "name_as_written": "パニックアメリカ",
+     "canonical_guess": "パニックアメリカ",
+     "note": ""
+    }
+   ]
+  },
+  "325312680800": {
    "category": "chat",
    "artists": [],
    "works": [],
-   "reason": "闲聊，未点名画师",
+   "reason": "玩梗/吐槽",
    "mentions": []
   },
-  "324090149568": {
+  "325310066064": {
+   "category": "artist_rec",
+   "artists": [
+    "落花入梦"
+   ],
+   "works": [],
+   "reason": "cy + 喜欢该画师",
+   "mentions": [
+    {
+     "name_as_written": "落花入梦",
+     "canonical_guess": "落花入梦",
+     "note": "cy + 喜欢该画师"
+    }
+   ]
+  },
+  "325203198752": {
+   "category": "artist_rec",
+   "artists": [
+    "kudaraji hatsuka"
+   ],
+   "works": [],
+   "reason": "名单外，拼写待核实",
+   "mentions": [
+    {
+     "name_as_written": "kudaraji hatsuka",
+     "canonical_guess": "kudaraji hatsuka",
+     "note": "名单外，拼写待核实"
+    }
+   ]
+  },
+  "322509781249": {
    "category": "chat",
    "artists": [],
    "works": [],
-   "reason": "闲聊，未点名画师",
+   "reason": "对画师群体的观点，未点名",
    "mentions": []
   },
-  "320104544785": {
+  "321433823825": {
+   "category": "artist_rec",
+   "artists": [
+    "無糖紅茶"
+   ],
+   "works": [],
+   "reason": "白看不厌的纯爱画风",
+   "mentions": [
+    {
+     "name_as_written": "无糖红茶",
+     "canonical_guess": "無糖紅茶",
+     "note": "白看不厌的纯爱画风"
+    }
+   ]
+  },
+  "321929440577": {
    "category": "chat",
    "artists": [],
    "works": [],
-   "reason": "闲聊，未点名画师",
+   "reason": "问梗 goat 含义",
    "mentions": []
   },
-  "320248869217": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324268111072": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "323584152224": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324089900864": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324098155008": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "319928770177": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "321354548865": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324128488416": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324128389856": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "323266256528": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324772476848": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "325045766256": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "325196348256": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324151451104": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "320388976289": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "320548217217": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "320647379265": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324522129552": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "320795958401": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "324815926800": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "325004986048": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "321316560945": {
-   "category": "chat",
-   "artists": [],
-   "works": [],
-   "reason": "闲聊，未点名画师",
-   "mentions": []
-  },
-  "320720399825": {
+  "326215626208": {
    "category": "ask",
    "artists": [],
    "works": [],
-   "reason": "问漫画名字",
+   "reason": "问 Up 封面女角色是谁",
    "mentions": []
   },
-  "320145710721": {
+  "326065611936": {
+   "category": "work_only",
+   "artists": [],
+   "works": [
+    "魔女的所爱之物"
+   ],
+   "reason": "识别作品《魔女的所爱之物》，男主是矮人",
+   "mentions": []
+  },
+  "322570592801": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "322590699377": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "326480112944": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "322402027249": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "326810415696": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "321511135985": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "评价视频里的作者，未点名",
+   "mentions": []
+  },
+  "321621704225": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "326314008304": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "327378346256": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "326402363120": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "325256569712": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "326480103968": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "327057976704": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "闲聊/无明确画师指向",
+   "mentions": []
+  },
+  "325988276656": {
+   "category": "ask",
+   "artists": [],
+   "works": [],
+   "reason": "问画师名字",
+   "mentions": []
+  },
+  "325254793744": {
    "category": "artist_rec",
    "artists": [
-    "關谷あさみ"
+    "田辺京"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "简体写法，规范为日文名",
    "mentions": [
     {
-     "name_as_written": "関谷あさみ",
-     "canonical_guess": "關谷あさみ",
-     "note": "画的确实好看，我也喜欢"
+     "name_as_written": "田边京",
+     "canonical_guess": "田辺京",
+     "note": "简体写法，规范为日文名"
     }
    ]
   },
-  "323983672192": {
+  "325255015968": {
    "category": "artist_rec",
    "artists": [
-    "三上ミカ"
+    "あたげ"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "名单外，日语片假名",
    "mentions": [
     {
-     "name_as_written": "三上mika",
-     "canonical_guess": "三上ミカ",
-     "note": "晚安系列无敌"
+     "name_as_written": "あたげ",
+     "canonical_guess": "あたげ",
+     "note": "名单外，日语片假名"
     }
    ]
   },
-  "323183394064": {
+  "325390906224": {
    "category": "artist_rec",
    "artists": [
-    "tamaki"
+    "R-man"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "名单外",
    "mentions": [
     {
-     "name_as_written": "tamaki",
-     "canonical_guess": "tamaki",
-     "note": "名单外，未核实"
+     "name_as_written": "R-man",
+     "canonical_guess": "R-man",
+     "note": "名单外"
     }
    ]
   },
-  "319445344529": {
+  "325423174480": {
    "category": "artist_rec",
    "artists": [
-    "ホムンクルス",
-    "幾花にいろ"
+    "kakao"
    ],
    "works": [],
-   "reason": "人造人、几花",
+   "reason": "也很夯",
    "mentions": [
     {
-     "name_as_written": "人造人",
-     "canonical_guess": "ホムンクルス",
-     "note": ""
-    },
-    {
-     "name_as_written": "几花",
-     "canonical_guess": "幾花にいろ",
-     "note": ""
+     "name_as_written": "kakao",
+     "canonical_guess": "kakao",
+     "note": "也很夯"
     }
    ]
   },
-  "319492645137": {
+  "321680241953": {
    "category": "artist_rec",
    "artists": [
-    "田屋沼屋"
+    "毛玉牛乳"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "居然没人提",
    "mentions": [
     {
-     "name_as_written": "田屋沼屋",
-     "canonical_guess": "田屋沼屋",
-     "note": ""
+     "name_as_written": "毛玉牛乳",
+     "canonical_guess": "毛玉牛乳",
+     "note": "居然没人提"
     }
    ]
   },
-  "323389301280": {
+  "321775636385": {
    "category": "artist_rec",
    "artists": [
-    "ぬんぬ",
-    "黒本君",
-    "たくじ",
-    "40010試作型",
-    "ほうき星",
-    "雲呑めお",
-    "森島コン"
+    "三食"
    ],
    "works": [],
-   "reason": "列举画师与社团",
+   "reason": "名单外，可能为画师三食",
    "mentions": [
     {
-     "name_as_written": "ぬんぬ",
-     "canonical_guess": "ぬんぬ",
-     "note": ""
-    },
-    {
-     "name_as_written": "黒本君",
-     "canonical_guess": "黒本君",
-     "note": "みくろぺえじ 社团"
-    },
-    {
-     "name_as_written": "たくじ",
-     "canonical_guess": "たくじ",
-     "note": "Number 2 社团，名单外，未核实"
-    },
-    {
-     "name_as_written": "40010試作型",
-     "canonical_guess": "40010試作型",
-     "note": ""
-    },
-    {
-     "name_as_written": "ほうき星",
-     "canonical_guess": "ほうき星",
-     "note": ""
-    },
-    {
-     "name_as_written": "雲呑めお",
-     "canonical_guess": "雲呑めお",
-     "note": ""
-    },
-    {
-     "name_as_written": "森島コン",
-     "canonical_guess": "森島コン",
-     "note": ""
+     "name_as_written": "三食",
+     "canonical_guess": "三食",
+     "note": "名单外，可能为画师三食"
     }
    ]
   },
-  "319741932769": {
+  "325856195120": {
    "category": "artist_rec",
    "artists": [
-    "いわお"
+    "Nakamura Regura"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "yyds",
    "mentions": [
     {
-     "name_as_written": "いわお",
-     "canonical_guess": "いわお",
-     "note": "这个画师我随便起飞"
+     "name_as_written": "仲村レグラ",
+     "canonical_guess": "Nakamura Regura",
+     "note": "yyds"
     }
    ]
   },
-  "323521670752": {
+  "326285483632": {
    "category": "artist_rec",
    "artists": [
-    "青豆腐"
+    "四万十"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "名单外",
    "mentions": [
     {
-     "name_as_written": "青豆腐",
-     "canonical_guess": "青豆腐",
-     "note": ""
+     "name_as_written": "四万十",
+     "canonical_guess": "四万十",
+     "note": "名单外"
     }
    ]
   },
-  "319772874801": {
-   "category": "artist_rec",
-   "artists": [
-    "笹森トモエ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "笹森",
-     "canonical_guess": "笹森トモエ",
-     "note": "看了半天没人提笹森"
-    }
-   ]
-  },
-  "319806553681": {
-   "category": "artist_rec",
-   "artists": [
-    "田屋沼屋"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "田屋沼屋",
-     "canonical_guess": "田屋沼屋",
-     "note": ""
-    }
-   ]
-  },
-  "323601427264": {
-   "category": "artist_rec",
-   "artists": [
-    "ratatatat74"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "ratatatat74",
-     "canonical_guess": "ratatatat74",
-     "note": "名单外，未核实"
-    }
-   ]
-  },
-  "323619267904": {
-   "category": "artist_rec",
-   "artists": [
-    "ratatatat74"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "ratatatat74",
-     "canonical_guess": "ratatatat74",
-     "note": ""
-    }
-   ]
-  },
-  "323804108816": {
-   "category": "artist_rec",
-   "artists": [
-    "海濑苍羽"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "海濑苍羽",
-     "canonical_guess": "海濑苍羽",
-     "note": ""
-    }
-   ]
-  },
-  "320040462481": {
-   "category": "artist_rec",
-   "artists": [
-    "WASABI"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "WASABI",
-     "canonical_guess": "WASABI",
-     "note": "亡国姬系列百看不厌"
-    }
-   ]
-  },
-  "320127118017": {
+  "326557700816": {
    "category": "artist_rec",
    "artists": [
     "40010試作型"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "点名推荐 40010",
    "mentions": [
     {
-     "name_as_written": "40010试作型",
+     "name_as_written": "40010",
      "canonical_guess": "40010試作型",
-     "note": "泪子那本我用了好久"
-    }
-   ]
-  },
-  "320168213617": {
-   "category": "artist_rec",
-   "artists": [
-    "加濑大辉"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "加濑大辉",
-     "canonical_guess": "加濑大辉",
-     "note": "名单外，未核实"
-    }
-   ]
-  },
-  "320191118209": {
-   "category": "artist_rec",
-   "artists": [
-    "柚十扇"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "柚十扇",
-     "canonical_guess": "柚十扇",
      "note": ""
     }
    ]
   },
-  "320371361601": {
+  "326802608128": {
    "category": "artist_rec",
    "artists": [
-    "清炭ハリケーン"
+    "kkan"
    ],
    "works": [],
-   "reason": "点名推荐画师",
+   "reason": "名单外，拼写待核实",
    "mentions": [
     {
-     "name_as_written": "清碳",
-     "canonical_guess": "清炭ハリケーン",
-     "note": ""
-    }
-   ]
-  },
-  "320568061617": {
-   "category": "artist_rec",
-   "artists": [
-    "妄想caution"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "妄想caution",
-     "canonical_guess": "妄想caution",
-     "note": "名单外，未核实"
-    }
-   ]
-  },
-  "320618757281": {
-   "category": "artist_rec",
-   "artists": [
-    "MUK"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "muk",
-     "canonical_guess": "MUK",
-     "note": ""
-    }
-   ]
-  },
-  "324433192400": {
-   "category": "artist_rec",
-   "artists": [
-    "濑浦沙悟"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "濑浦沙悟",
-     "canonical_guess": "濑浦沙悟",
-     "note": "名单外，未核实"
-    }
-   ]
-  },
-  "320637291713": {
-   "category": "artist_rec",
-   "artists": [
-    "呉マサヒロ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "呉マサヒロ",
-     "canonical_guess": "呉マサヒロ",
-     "note": "这位老师嘛"
-    }
-   ]
-  },
-  "320981311793": {
-   "category": "artist_rec",
-   "artists": [
-    "かめたろ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "かめたろ",
-     "canonical_guess": "かめたろ",
-     "note": "看的很爽"
-    }
-   ]
-  },
-  "321079200977": {
-   "category": "artist_rec",
-   "artists": [
-    "きゃらだいん",
-    "たまび"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "きゃらだいん",
-     "canonical_guess": "きゃらだいん",
-     "note": ""
-    },
-    {
-     "name_as_written": "たまび",
-     "canonical_guess": "たまび",
-     "note": ""
-    }
-   ]
-  },
-  "321124778305": {
-   "category": "artist_rec",
-   "artists": [
-    "真白しらこ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "真白しらこ",
-     "canonical_guess": "真白しらこ",
-     "note": "真神"
-    }
-   ]
-  },
-  "321139822721": {
-   "category": "artist_rec",
-   "artists": [
-    "調四季"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "调四季",
-     "canonical_guess": "調四季",
-     "note": ""
-    }
-   ]
-  },
-  "324984175392": {
-   "category": "artist_rec",
-   "artists": [
-    "袁藤冲人"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "袁藤冲人",
-     "canonical_guess": "袁藤冲人",
-     "note": ""
-    }
-   ]
-  },
-  "325018574384": {
-   "category": "artist_rec",
-   "artists": [
-    "レフトハンド"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "レフトハンド",
-     "canonical_guess": "レフトハンド",
-     "note": ""
-    }
-   ]
-  },
-  "321210590673": {
-   "category": "artist_rec",
-   "artists": [
-    "肉棒魔羅ノ進"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "肉棒魔罗",
-     "canonical_guess": "肉棒魔羅ノ進",
-     "note": ""
-    }
-   ]
-  },
-  "325066963664": {
-   "category": "artist_rec",
-   "artists": [
-    "みちきんぐ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "米奇王",
-     "canonical_guess": "みちきんぐ",
-     "note": ""
-    }
-   ]
-  },
-  "325091476288": {
-   "category": "artist_rec",
-   "artists": [
-    "ポン高花田"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "ポン高花田",
-     "canonical_guess": "ポン高花田",
-     "note": ""
-    }
-   ]
-  },
-  "321278799121": {
-   "category": "artist_rec",
-   "artists": [
-    "白銀木犀"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "白銀木犀",
-     "canonical_guess": "白銀木犀",
-     "note": ""
-    }
-   ]
-  },
-  "325153242240": {
-   "category": "artist_rec",
-   "artists": [
-    "山绀屋やまこんぶ",
-    "いづれ"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "山紺屋",
-     "canonical_guess": "山绀屋やまこんぶ",
-     "note": ""
-    },
-    {
-     "name_as_written": "いづれ",
-     "canonical_guess": "いづれ",
-     "note": "名单外，未核实"
-    }
-   ]
-  },
-  "321339090257": {
-   "category": "artist_rec",
-   "artists": [
-    "hisasi"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "hisasi",
-     "canonical_guess": "hisasi",
-     "note": ""
-    }
-   ]
-  },
-  "325162799024": {
-   "category": "artist_rec",
-   "artists": [
-    "左藤空気"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "左藤空气",
-     "canonical_guess": "左藤空気",
-     "note": ""
-    }
-   ]
-  },
-  "325177613920": {
-   "category": "artist_rec",
-   "artists": [
-    "三色坊"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "三色坊",
-     "canonical_guess": "三色坊",
-     "note": "疑社团名，未核实"
-    }
-   ]
-  },
-  "325180525984": {
-   "category": "artist_rec",
-   "artists": [
-    "江鸟"
-   ],
-   "works": [],
-   "reason": "点名推荐画师",
-   "mentions": [
-    {
-     "name_as_written": "江鸟",
-     "canonical_guess": "江鸟",
-     "note": "名单外，未核实"
+     "name_as_written": "kkan",
+     "canonical_guess": "kkan",
+     "note": "名单外，拼写待核实"
     }
    ]
   }
