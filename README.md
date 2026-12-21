@@ -23,13 +23,14 @@ scripts/
   fetch.py            抓取评论：一级两通道并集，楼中楼逐楼翻页，按 rpid 合并
   make_input.py       生成复核入参 review_input.json
   merge_review.py     合并复核结果（删占位/追加提及/别名回写/清队列）
-  build.py            重建 artists_raw.json / data.json / 画师推荐榜.md / .csv
+  build.py            重建 artists_raw.json / data.json / comments.json / 画师推荐榜.md / .csv
   ai_prompt.md        复核规则与字段说明
   publish.sh          同步 docs/ 并推送 GitHub
 web/
   server.js           静态服务 + /api/data
   public/index.html   单页前端
-data.json             网页数据
+data.json             网页数据（画师、作品、统计）
+comments.json         评论原文（页面异步加载）
 画师推荐榜.md / .csv   结构化榜单
 ```
 
