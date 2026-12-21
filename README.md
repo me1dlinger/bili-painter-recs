@@ -4,6 +4,8 @@
 
 从该视频评论区抽取画师与作品推荐，去重、结构化，生成可检索的分析网页。
 
+![页面截图](web/shots/screenshot_1.png)
+
 ## 数据
 
 - 在线：https://me1dlinger.github.io/bili-painter-recs/

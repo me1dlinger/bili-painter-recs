@@ -1,4 +1,5 @@
-web/shots/
+web/shots/*
+!web/shots/screenshot_1.png
 __pycache__/
 *.pyc
 *.log
