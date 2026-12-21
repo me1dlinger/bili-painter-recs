@@ -704,10 +704,23 @@ function syncRows(){
 }
 
 function artistPics(a){
+  // 一条评论可能同时提到多个画师、又配了多张图：图归谁无法判断。
+  // 这种被两个及以上画师共用的评论，图不进任何画师的详情，避免 A 的详情里出现 B 的图。
+  const owners = {};
+  (state.data.artists || []).forEach(x => (x.evidence || []).forEach(e => {
+    const k = String(e.rpid == null ? '' : e.rpid).trim();
+    if (!k) return;
+    (owners[k] = owners[k] || new Set()).add(x.name);
+  }));
+  const byRpid = {};
+  (state.data.comments || []).forEach(c => { byRpid[String(c.rpid)] = c; });
   const seen = new Set(), out = [];
-  const rp = new Set((a.evidence || []).map(e => String(e.rpid == null ? '' : e.rpid)).filter(Boolean));
-  (state.data.comments || []).forEach(c => {
-    if (!rp.has(String(c.rpid))) return;
+  const rp = new Set((a.evidence || []).map(e => String(e.rpid == null ? '' : e.rpid).trim()).filter(Boolean));
+  rp.forEach(k => {
+    const c = byRpid[k];
+    if (!c) return;
+    const own = owners[k];
+    if (!own || own.size !== 1) return;     // 多画师共用（或无人归属）→ 不展示
     (c.pictures || []).forEach(p => { if (p.src && !seen.has(p.src)){ seen.add(p.src); out.push(p); } });
   });
   return out;
