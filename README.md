@@ -15,7 +15,7 @@
 
 ```
 store/                数据
-  comments.json       评论原文：rpid/user/content/like/rcount/ctime/isSub/root
+  comments.json       评论原文：rpid/user/content/like/rcount/ctime/isSub/root/pictures
   mentions.json       画师提及记录，按评论去重
   config.json         别名归一表、低置信名单、作品表、手写标注
   state.json          上次抓取状态
@@ -34,6 +34,8 @@ data.json             网页数据
 ```
 
 ## 更新方式
+
+依赖 Python 与 bilibili_api。
 
 ```bash
 python scripts/fetch.py          # 抓取新评论
