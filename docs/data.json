@@ -9,35 +9,94 @@
    "face": "https://i2.hdslb.com/bfs/face/b2eb273da86c88f1a9f11a2a20886dcedf4a6729.jpg"
   },
   "desc": "各位想看切片的可以点点关注\n瓶子君152:\nhttps://space.bilibili.com/730732",
-  "fetchedAt": "2026-12-21 10:06:33",
-  "claimedReplyCount": 1141,
-  "rootCount": 297,
-  "subCount": 868,
-  "totalCount": 1165,
+  "fetchedAt": "2026-12-24 10:25:57",
+  "claimedReplyCount": 1138,
+  "rootCount": 299,
+  "subCount": 874,
+  "totalCount": 1173,
   "update": {
-   "lastFetchAt": "2026-12-21 10:06:33",
-   "lastFetchNew": 0,
-   "publishedAt": "2026-12-21 11:11:07",
+   "lastFetchAt": "2026-12-24 10:25:57",
+   "lastFetchNew": 8,
+   "publishedAt": "2026-12-21 11:48:23",
    "lastContentAt": "2026-12-21 11:11:07",
    "delta": {
-    "comments": 0,
-    "artists": 0,
-    "mentions": 0
+    "comments": 8,
+    "artists": 58,
+    "mentions": 61
    },
-   "newArtists": [],
+   "newArtists": [
+    "Fataaa",
+    "Fatalpulse",
+    "IA1010",
+    "Monaim",
+    "Myamul",
+    "Ricky",
+    "WaterRing",
+    "bechu",
+    "berg",
+    "iumu",
+    "nnnn",
+    "s73d",
+    "shuffle",
+    "swd3e2",
+    "あらきかなお",
+    "いなそつ",
+    "うがつまつき",
+    "うこ",
+    "おししお",
+    "おりーぶ",
+    "かろちー",
+    "きんだつ",
+    "こもた",
+    "ちょいもず",
+    "なかまい",
+    "ねこめたる",
+    "はつやすみ",
+    "はとめ本舗",
+    "ひみつ",
+    "ふけまち",
+    "みぞね",
+    "よふかしのへや",
+    "りょう",
+    "エデン&イブ",
+    "エロ井ロエ",
+    "クロマユ",
+    "ケミガワ",
+    "スギユウ",
+    "ミコジン",
+    "モチ",
+    "ユーキ菜園",
+    "丑露ムキ",
+    "中村六翅",
+    "傭兵の人権感",
+    "博哥",
+    "彥",
+    "本条たたみ",
+    "柳原ミツキ",
+    "森下ねむ",
+    "浅貝もっちぬ",
+    "潮汐きよし",
+    "無望菜志",
+    "瓦爺",
+    "畳",
+    "矼房",
+    "脆炒瓜子",
+    "青色3号",
+    "鳶村"
+   ],
    "newWorks": []
   }
  },
  "stats": {
   "categories": {
-   "chat": 444,
-   "artist_rec": 661,
-   "work_only": 12,
-   "ask": 28,
+   "chat": 446,
+   "artist_rec": 665,
+   "work_only": 13,
+   "ask": 29,
    "empty": 20
   },
-  "artistCount": 615,
-  "mentionCount": 1144
+  "artistCount": 673,
+  "mentionCount": 1205
  },
  "artists": [
   {
@@ -52,7 +111,7 @@
    ],
    "mentions": 22,
    "users": 20,
-   "likes": 466,
+   "likes": 467,
    "lowConfidence": false,
    "notes": [
     "顶中顶",
@@ -1939,7 +1998,7 @@
    ],
    "mentions": 10,
    "users": 9,
-   "likes": 174,
+   "likes": 176,
    "lowConfidence": false,
    "notes": [
     "人外本，粉红漫画上刷到",
@@ -2215,7 +2274,7 @@
    "aliases": [],
    "mentions": 9,
    "users": 9,
-   "likes": 68,
+   "likes": 69,
    "lowConfidence": false,
    "notes": [
     "看的好看的本子画师几乎全进备忘录了",
@@ -2908,6 +2967,74 @@
    ]
   },
   {
+   "name": "師走の翁",
+   "aliases": [
+    "师走",
+    "师走の翁",
+    "师走之翁"
+   ],
+   "mentions": 6,
+   "users": 4,
+   "likes": 14,
+   "lowConfidence": false,
+   "notes": [
+    "剧情脑洞太无敌了",
+    "推荐你师走之翁，这剧情能绷住的都是神人了",
+    "翁計畫，好像有很多翻译，你自己找吧，实在不行搜 freeze，最有名的一部作品",
+    "评价人物动态感"
+   ],
+   "evidence": [
+    {
+     "rpid": 322411946864,
+     "commenter": "卡普斯基",
+     "isSub": false,
+     "written": "师走の翁",
+     "context": "",
+     "note": ""
+    },
+    {
+     "rpid": 322689272944,
+     "commenter": "101连击熊",
+     "isSub": true,
+     "written": "師走の翁",
+     "context": "",
+     "note": ""
+    },
+    {
+     "rpid": 322780142240,
+     "commenter": "Gabriel_ovo",
+     "isSub": false,
+     "written": "师走之翁",
+     "context": "",
+     "note": "剧情脑洞太无敌了"
+    },
+    {
+     "rpid": 322869245184,
+     "commenter": "Gabriel_ovo",
+     "isSub": true,
+     "written": "师走之翁",
+     "context": "",
+     "note": "推荐你师走之翁，这剧情能绷住的都是神人了"
+    },
+    {
+     "rpid": 322869892512,
+     "commenter": "Gabriel_ovo",
+     "isSub": true,
+     "written": "師走の翁",
+     "context": "",
+     "note": "翁計畫，好像有很多翻译，你自己找吧，实在不行搜 freeze，最有名的一部作品"
+    },
+    {
+     "rpid": 327874050080,
+     "commenter": "Fitzkes",
+     "isSub": true,
+     "written": "师走",
+     "context": "",
+     "note": "评价人物动态感"
+    }
+   ]
+  },
+  {
    "name": "92m",
    "aliases": [
     "92M"
@@ -2965,11 +3092,69 @@
    ]
   },
   {
+   "name": "as109",
+   "aliases": [
+    "正経同人 (As109)"
+   ],
+   "mentions": 5,
+   "users": 5,
+   "likes": 15,
+   "lowConfidence": false,
+   "notes": [
+    "伟大，无需多言",
+    "自己 EH 下载栏中的画师",
+    "教会了我做人的道理",
+    "社团「正経同人」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 322426521008,
+     "commenter": "營業員45136",
+     "isSub": true,
+     "written": "as109",
+     "context": "",
+     "note": ""
+    },
+    {
+     "rpid": 322395195440,
+     "commenter": "変身はダメ_死刑",
+     "isSub": false,
+     "written": "as109",
+     "context": "",
+     "note": "伟大，无需多言"
+    },
+    {
+     "rpid": 322413257040,
+     "commenter": "绅士雏",
+     "isSub": false,
+     "written": "as109",
+     "context": "",
+     "note": "自己 EH 下载栏中的画师"
+    },
+    {
+     "rpid": 318747813025,
+     "commenter": "霜晰夜",
+     "isSub": true,
+     "written": "as109",
+     "context": "",
+     "note": "教会了我做人的道理"
+    },
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "正経同人 (As109)",
+     "context": "",
+     "note": "社团「正経同人」的作者"
+    }
+   ]
+  },
+  {
    "name": "eo58",
    "aliases": [],
    "mentions": 5,
    "users": 5,
-   "likes": 166,
+   "likes": 167,
    "lowConfidence": false,
    "notes": [
     "基本功扎实，现代最强",
@@ -3318,7 +3503,7 @@
    ],
    "mentions": 5,
    "users": 5,
-   "likes": 462,
+   "likes": 463,
    "lowConfidence": false,
    "notes": [
     "顶级纯爱画师",
@@ -3435,7 +3620,7 @@
    ],
    "mentions": 5,
    "users": 5,
-   "likes": 73,
+   "likes": 74,
    "lowConfidence": false,
    "notes": [
     "简繁两写法属同一位",
@@ -3596,64 +3781,6 @@
    ]
   },
   {
-   "name": "師走の翁",
-   "aliases": [
-    "师走の翁",
-    "师走之翁"
-   ],
-   "mentions": 5,
-   "users": 3,
-   "likes": 14,
-   "lowConfidence": false,
-   "notes": [
-    "剧情脑洞太无敌了",
-    "推荐你师走之翁，这剧情能绷住的都是神人了",
-    "翁計畫，好像有很多翻译，你自己找吧，实在不行搜 freeze，最有名的一部作品"
-   ],
-   "evidence": [
-    {
-     "rpid": 322411946864,
-     "commenter": "卡普斯基",
-     "isSub": false,
-     "written": "师走の翁",
-     "context": "",
-     "note": ""
-    },
-    {
-     "rpid": 322689272944,
-     "commenter": "101连击熊",
-     "isSub": true,
-     "written": "師走の翁",
-     "context": "",
-     "note": ""
-    },
-    {
-     "rpid": 322780142240,
-     "commenter": "Gabriel_ovo",
-     "isSub": false,
-     "written": "师走之翁",
-     "context": "",
-     "note": "剧情脑洞太无敌了"
-    },
-    {
-     "rpid": 322869245184,
-     "commenter": "Gabriel_ovo",
-     "isSub": true,
-     "written": "师走之翁",
-     "context": "",
-     "note": "推荐你师走之翁，这剧情能绷住的都是神人了"
-    },
-    {
-     "rpid": 322869892512,
-     "commenter": "Gabriel_ovo",
-     "isSub": true,
-     "written": "師走の翁",
-     "context": "",
-     "note": "翁計畫，好像有很多翻译，你自己找吧，实在不行搜 freeze，最有名的一部作品"
-    }
-   ]
-  },
-  {
    "name": "胃之上奇嘉郎",
    "aliases": [
     "胃之上奇朗"
@@ -3759,53 +3886,6 @@
      "written": "仲村レグラ",
      "context": "",
      "note": "yyds"
-    }
-   ]
-  },
-  {
-   "name": "as109",
-   "aliases": [],
-   "mentions": 4,
-   "users": 4,
-   "likes": 15,
-   "lowConfidence": false,
-   "notes": [
-    "伟大，无需多言",
-    "自己 EH 下载栏中的画师",
-    "教会了我做人的道理"
-   ],
-   "evidence": [
-    {
-     "rpid": 322426521008,
-     "commenter": "營業員45136",
-     "isSub": true,
-     "written": "as109",
-     "context": "",
-     "note": ""
-    },
-    {
-     "rpid": 322395195440,
-     "commenter": "変身はダメ_死刑",
-     "isSub": false,
-     "written": "as109",
-     "context": "",
-     "note": "伟大，无需多言"
-    },
-    {
-     "rpid": 322413257040,
-     "commenter": "绅士雏",
-     "isSub": false,
-     "written": "as109",
-     "context": "",
-     "note": "自己 EH 下载栏中的画师"
-    },
-    {
-     "rpid": 318747813025,
-     "commenter": "霜晰夜",
-     "isSub": true,
-     "written": "as109",
-     "context": "",
-     "note": "教会了我做人的道理"
     }
    ]
   },
@@ -4658,7 +4738,7 @@
    ],
    "mentions": 3,
    "users": 3,
-   "likes": 85,
+   "likes": 86,
    "lowConfidence": false,
    "notes": [
     "看的好看的本子画师几乎全进备忘录了",
@@ -6960,6 +7040,33 @@
    ]
   },
   {
+   "name": "吉田killy",
+   "aliases": [],
+   "mentions": 2,
+   "users": 2,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [],
+   "evidence": [
+    {
+     "rpid": 322531307360,
+     "commenter": "大吉凛红茶",
+     "isSub": true,
+     "written": "吉田killy",
+     "context": "",
+     "note": ""
+    },
+    {
+     "rpid": 323841676385,
+     "commenter": "东方不氪",
+     "isSub": true,
+     "written": "吉田killy",
+     "context": "",
+     "note": ""
+    }
+   ]
+  },
+  {
    "name": "大嘘",
    "aliases": [],
    "mentions": 2,
@@ -7771,7 +7878,7 @@
    "aliases": [],
    "mentions": 2,
    "users": 2,
-   "likes": 164,
+   "likes": 165,
    "lowConfidence": false,
    "notes": [
     "心目中的最古goat，史上最强",
@@ -8874,6 +8981,50 @@
    ]
   },
   {
+   "name": "Fataaa",
+   "aliases": [
+    "東泉重工 (Fataaa)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「東泉重工」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "東泉重工 (Fataaa)",
+     "context": "",
+     "note": "社团「東泉重工」的作者"
+    }
+   ]
+  },
+  {
+   "name": "Fatalpulse",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "Fatalpulse",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
    "name": "GSUS",
    "aliases": [],
    "mentions": 1,
@@ -8912,6 +9063,27 @@
      "written": "Hazuki ten",
      "context": "",
      "note": "电车第一部不用台词的神作"
+    }
+   ]
+  },
+  {
+   "name": "IA1010",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "IA1010",
+     "context": "",
+     "note": "留档清单中的作者名"
     }
    ]
   },
@@ -9164,6 +9336,50 @@
    ]
   },
   {
+   "name": "Monaim",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "Monaim",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
+   "name": "Myamul",
+   "aliases": [
+    "エロクマ (Myamul)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「エロクマ」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "エロクマ (Myamul)",
+     "context": "",
+     "note": "社团「エロクマ」的作者"
+    }
+   ]
+  },
+  {
    "name": "MだSたろう",
    "aliases": [],
    "mentions": 1,
@@ -9267,6 +9483,27 @@
    ]
   },
   {
+   "name": "Ricky",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "Ricky",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
    "name": "RoFlyエリ",
    "aliases": [],
    "mentions": 1,
@@ -9345,6 +9582,29 @@
      "written": "WASABI",
      "context": "",
      "note": "亡国姬系列百看不厌"
+    }
+   ]
+  },
+  {
+   "name": "WaterRing",
+   "aliases": [
+    "水之色 (WaterRing)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「水之色」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "水之色 (WaterRing)",
+     "context": "",
+     "note": "社团「水之色」的作者"
     }
    ]
   },
@@ -9461,6 +9721,48 @@
      "written": "banssee",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "bechu",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "bechu",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
+   "name": "berg",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "名单外，拼写待核实"
+   ],
+   "evidence": [
+    {
+     "rpid": 323841676385,
+     "commenter": "东方不氪",
+     "isSub": true,
+     "written": "berg",
+     "context": "",
+     "note": "名单外，拼写待核实"
     }
    ]
   },
@@ -9840,6 +10142,27 @@
      "written": "ihn",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "iumu",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "iumu",
+     "context": "",
+     "note": "留档清单中的作者名"
     }
    ]
   },
@@ -10528,6 +10851,29 @@
    ]
   },
   {
+   "name": "nnnn",
+   "aliases": [
+    "とのこいろ (nnnn)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「とのこいろ」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "とのこいろ (nnnn)",
+     "context": "",
+     "note": "社团「とのこいろ」的作者"
+    }
+   ]
+  },
+  {
    "name": "ntrzelda",
    "aliases": [],
    "mentions": 1,
@@ -10789,6 +11135,29 @@
    ]
   },
   {
+   "name": "s73d",
+   "aliases": [
+    "砂亭 (s73d)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「砂亭」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "砂亭 (s73d)",
+     "context": "",
+     "note": "社团「砂亭」的作者"
+    }
+   ]
+  },
+  {
    "name": "scarlettann",
    "aliases": [],
    "mentions": 1,
@@ -10888,6 +11257,29 @@
    ]
   },
   {
+   "name": "shuffle",
+   "aliases": [
+    "新生ロリショタ (shuffle、kozi)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「新生ロリショタ」的作者之一"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "新生ロリショタ (shuffle、kozi)",
+     "context": "",
+     "note": "社团「新生ロリショタ」的作者之一"
+    }
+   ]
+  },
+  {
    "name": "sian",
    "aliases": [],
    "mentions": 1,
@@ -10941,6 +11333,27 @@
      "written": "sincos",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "swd3e2",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "名单外，拼写待核实"
+   ],
+   "evidence": [
+    {
+     "rpid": 327738610304,
+     "commenter": "满庭皆飘茉莉雨",
+     "isSub": true,
+     "written": "swd3e2",
+     "context": "",
+     "note": "名单外，拼写待核实"
     }
    ]
   },
@@ -11395,6 +11808,29 @@
    ]
   },
   {
+   "name": "あらきかなお",
+   "aliases": [
+    "ciaociao (あらきかなお)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ciaociao」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ciaociao (あらきかなお)",
+     "context": "",
+     "note": "社团「ciaociao」的作者"
+    }
+   ]
+  },
+  {
    "name": "いたちょう",
    "aliases": [],
    "mentions": 1,
@@ -11458,6 +11894,29 @@
    ]
   },
   {
+   "name": "いなそつ",
+   "aliases": [
+    "粉末抹茶 (いなそつ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「粉末抹茶」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "粉末抹茶 (いなそつ)",
+     "context": "",
+     "note": "社团「粉末抹茶」的作者"
+    }
+   ]
+  },
+  {
    "name": "いわお",
    "aliases": [],
    "mentions": 1,
@@ -11475,6 +11934,50 @@
      "written": "いわお",
      "context": "",
      "note": "这个画师我随便起飞"
+    }
+   ]
+  },
+  {
+   "name": "うがつまつき",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "うがつまつき",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
+   "name": "うこ",
+   "aliases": [
+    "えだまめ亭 (うこ)ナポ"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「えだまめ亭」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "えだまめ亭 (うこ)ナポ",
+     "context": "",
+     "note": "社团「えだまめ亭」的作者"
     }
    ]
   },
@@ -11582,6 +12085,29 @@
    ]
   },
   {
+   "name": "おししお",
+   "aliases": [
+    "おちちお (おししお)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「おちちお」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "おちちお (おししお)",
+     "context": "",
+     "note": "社团「おちちお」的作者"
+    }
+   ]
+  },
+  {
    "name": "おとちち",
    "aliases": [
     "おとちち（SOUND MILK）/（Otochichi）"
@@ -11662,6 +12188,29 @@
      "written": "おはぎさん",
      "context": "",
      "note": "看的好看的本子画师几乎全进备忘录了"
+    }
+   ]
+  },
+  {
+   "name": "おりーぶ",
+   "aliases": [
+    "六丁の目 (おりーぶ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「六丁の目」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "六丁の目 (おりーぶ)",
+     "context": "",
+     "note": "社团「六丁の目」的作者"
     }
    ]
   },
@@ -11830,6 +12379,29 @@
    ]
   },
   {
+   "name": "かろちー",
+   "aliases": [
+    "餅屋 (かろちー)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「餅屋」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "餅屋 (かろちー)",
+     "context": "",
+     "note": "社团「餅屋」的作者"
+    }
+   ]
+  },
+  {
    "name": "かわさき",
    "aliases": [],
    "mentions": 1,
@@ -11952,6 +12524,27 @@
    ]
   },
   {
+   "name": "きんだつ",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "きんだつ",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
    "name": "くがら",
    "aliases": [],
    "mentions": 1,
@@ -12070,6 +12663,27 @@
      "written": "こむぎ@小麦_こむぎ",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "こもた",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "こもた",
+     "context": "",
+     "note": "留档清单中的作者名"
     }
    ]
   },
@@ -12257,6 +12871,29 @@
    ]
   },
   {
+   "name": "ちょいもず",
+   "aliases": [
+    "棚からマリアージュ (ちょいもず)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「棚からマリアージュ」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "棚からマリアージュ (ちょいもず)",
+     "context": "",
+     "note": "社团「棚からマリアージュ」的作者"
+    }
+   ]
+  },
+  {
    "name": "つかこ",
    "aliases": [],
    "mentions": 1,
@@ -12339,6 +12976,29 @@
    ]
   },
   {
+   "name": "なかまい",
+   "aliases": [
+    "NANACAN (な木瀬樹、なかまい)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「NANACAN」的作者之一"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "NANACAN (な木瀬樹、なかまい)",
+     "context": "",
+     "note": "社团「NANACAN」的作者之一"
+    }
+   ]
+  },
+  {
    "name": "ななかまい",
    "aliases": [
     "七花舞_ななかまい"
@@ -12383,6 +13043,29 @@
    ]
   },
   {
+   "name": "ねこめたる",
+   "aliases": [
+    "合衆国ネタメコル (ねこめたる)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「合衆国ネタメコル」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "合衆国ネタメコル (ねこめたる)",
+     "context": "",
+     "note": "社团「合衆国ネタメコル」的作者"
+    }
+   ]
+  },
+  {
    "name": "のんすとっぷ",
    "aliases": [],
    "mentions": 1,
@@ -12404,6 +13087,48 @@
    ]
   },
   {
+   "name": "はつやすみ",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "はつやすみ",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
+   "name": "はとめ本舗",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "はとめ本舗",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
    "name": "はらぺこ定食",
    "aliases": [],
    "mentions": 1,
@@ -12419,6 +13144,29 @@
      "written": "はらぺこ定食",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "ひみつ",
+   "aliases": [
+    "ひみつの縄小屋 (ひみつ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ひみつの縄小屋」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ひみつの縄小屋 (ひみつ)",
+     "context": "",
+     "note": "社团「ひみつの縄小屋」的作者"
     }
    ]
   },
@@ -12480,6 +13228,27 @@
      "written": "ふうりん亭",
      "context": "",
      "note": "冬虫夏草"
+    }
+   ]
+  },
+  {
+   "name": "ふけまち",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ふけまち",
+     "context": "",
+     "note": "留档清单中的社团名"
     }
    ]
   },
@@ -12669,6 +13438,27 @@
    ]
   },
   {
+   "name": "みぞね",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "みぞね",
+     "context": "",
+     "note": "留档清单中的作者名"
+    }
+   ]
+  },
+  {
    "name": "めぐりあそび",
    "aliases": [],
    "mentions": 1,
@@ -12772,6 +13562,27 @@
    ]
   },
   {
+   "name": "よふかしのへや",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "よふかしのへや",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
    "name": "よむ",
    "aliases": [],
    "mentions": 1,
@@ -12810,6 +13621,29 @@
      "written": "りとる☆はむれっと",
      "context": "",
      "note": "有一本是ts萌萌哒少女，喜欢大鸟萌妹的有福了"
+    }
+   ]
+  },
+  {
+   "name": "りょう",
+   "aliases": [
+    "めたもる (りょう)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「めたもる」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "めたもる (りょう)",
+     "context": "",
+     "note": "社团「めたもる」的作者"
     }
    ]
   },
@@ -12894,6 +13728,50 @@
      "written": "アトリエマゾ (doskoinpo)",
      "context": "",
      "note": "日文名 + 罗马音成对写法"
+    }
+   ]
+  },
+  {
+   "name": "エデン&イブ",
+   "aliases": [
+    "エデン&amp;イブ"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "エデン&amp;イブ",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
+   "name": "エロ井ロエ",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "エロ井ロエ",
+     "context": "",
+     "note": "留档清单中的作者名"
     }
    ]
   },
@@ -13001,6 +13879,29 @@
    ]
   },
   {
+   "name": "クロマユ",
+   "aliases": [
+    "ブラックコクーン (クロマユ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ブラックコクーン」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ブラックコクーン (クロマユ)",
+     "context": "",
+     "note": "社团「ブラックコクーン」的作者"
+    }
+   ]
+  },
+  {
    "name": "グリコーゲン",
    "aliases": [],
    "mentions": 1,
@@ -13018,6 +13919,29 @@
      "written": "グリコーゲン",
      "context": "",
      "note": "长名单其中一位"
+    }
+   ]
+  },
+  {
+   "name": "ケミガワ",
+   "aliases": [
+    "ぶた小屋 (ケミガワ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ぶた小屋」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ぶた小屋 (ケミガワ)",
+     "context": "",
+     "note": "社团「ぶた小屋」的作者"
     }
    ]
   },
@@ -13100,6 +14024,29 @@
      "written": "スカイ",
      "context": "",
      "note": "长名单其中一位"
+    }
+   ]
+  },
+  {
+   "name": "スギユウ",
+   "aliases": [
+    "しろくろうさ (スギユウ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「しろくろうさ」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "しろくろうさ (スギユウ)",
+     "context": "",
+     "note": "社团「しろくろうさ」的作者"
     }
    ]
   },
@@ -13371,6 +14318,29 @@
    ]
   },
   {
+   "name": "ミコジン",
+   "aliases": [
+    "みじ屋 (ミコジン)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「みじ屋」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "みじ屋 (ミコジン)",
+     "context": "",
+     "note": "社团「みじ屋」的作者"
+    }
+   ]
+  },
+  {
    "name": "ミルクセーキ",
    "aliases": [],
    "mentions": 1,
@@ -13453,6 +14423,29 @@
    ]
   },
   {
+   "name": "モチ",
+   "aliases": [
+    "RIN(モチ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「RIN」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "RIN(モチ)",
+     "context": "",
+     "note": "社团「RIN」的作者"
+    }
+   ]
+  },
+  {
    "name": "ユイザキカズヤ",
    "aliases": [],
    "mentions": 1,
@@ -13470,6 +14463,27 @@
      "written": "ユイザキカズヤ",
      "context": "",
      "note": "长名单其中一位"
+    }
+   ]
+  },
+  {
+   "name": "ユーキ菜園",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ユーキ菜園",
+     "context": "",
+     "note": "留档清单中的社团名"
     }
    ]
   },
@@ -13764,6 +14778,29 @@
    ]
   },
   {
+   "name": "丑露ムキ",
+   "aliases": [
+    "埋葬ノ底 (丑露ムキ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「埋葬ノ底」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "埋葬ノ底 (丑露ムキ)",
+     "context": "",
+     "note": "社团「埋葬ノ底」的作者"
+    }
+   ]
+  },
+  {
    "name": "东堂葵",
    "aliases": [],
    "mentions": 1,
@@ -13802,6 +14839,29 @@
      "written": "东扇",
      "context": "",
      "note": "列举推荐，名单外，未核实"
+    }
+   ]
+  },
+  {
+   "name": "中村六翅",
+   "aliases": [
+    "朝花社同人 (中村六翅)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「朝花社同人」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "朝花社同人 (中村六翅)",
+     "context": "",
+     "note": "社团「朝花社同人」的作者"
     }
    ]
   },
@@ -14016,6 +15076,27 @@
    ]
   },
   {
+   "name": "傭兵の人権感",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的社团名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "傭兵の人権感",
+     "context": "",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  {
    "name": "儒宅",
    "aliases": [],
    "mentions": 1,
@@ -14138,6 +15219,29 @@
    ]
   },
   {
+   "name": "博哥",
+   "aliases": [
+    "CreShadow (博哥)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「CreShadow」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "CreShadow (博哥)",
+     "context": "",
+     "note": "社团「CreShadow」的作者"
+    }
+   ]
+  },
+  {
    "name": "印度カリー",
    "aliases": [],
    "mentions": 1,
@@ -14193,25 +15297,6 @@
      "commenter": "十七月の凌冬",
      "isSub": true,
      "written": "吉成钢",
-     "context": "",
-     "note": ""
-    }
-   ]
-  },
-  {
-   "name": "吉田killy",
-   "aliases": [],
-   "mentions": 1,
-   "users": 1,
-   "likes": 0,
-   "lowConfidence": false,
-   "notes": [],
-   "evidence": [
-    {
-     "rpid": 322531307360,
-     "commenter": "大吉凛红茶",
-     "isSub": true,
-     "written": "吉田killy",
      "context": "",
      "note": ""
     }
@@ -14870,6 +15955,29 @@
    ]
   },
   {
+   "name": "彥",
+   "aliases": [
+    "正経同人 (彥)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「正経同人」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "正経同人 (彥)",
+     "context": "",
+     "note": "社团「正経同人」的作者"
+    }
+   ]
+  },
+  {
    "name": "御免なさい",
    "aliases": [],
    "mentions": 1,
@@ -15057,7 +16165,7 @@
    ],
    "mentions": 1,
    "users": 1,
-   "likes": 0,
+   "likes": 1,
    "lowConfidence": false,
    "notes": [],
    "evidence": [
@@ -15133,6 +16241,29 @@
      "written": "本庄雷太",
      "context": "",
      "note": "絶対少女（名单外，未核实）"
+    }
+   ]
+  },
+  {
+   "name": "本条たたみ",
+   "aliases": [
+    "WASABI (本条たたみ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「WASABI」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "WASABI (本条たたみ)",
+     "context": "",
+     "note": "社团「WASABI」的作者"
     }
    ]
   },
@@ -15213,6 +16344,29 @@
      "written": "柚子奈",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "柳原ミツキ",
+   "aliases": [
+    "I&#39;m moralist (柳原ミツキ、犬侍、半里バード)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「I'm moralist」的作者之一"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "I&#39;m moralist (柳原ミツキ、犬侍、半里バード)",
+     "context": "",
+     "note": "社团「I'm moralist」的作者之一"
     }
    ]
   },
@@ -15360,6 +16514,29 @@
    ]
   },
   {
+   "name": "森下ねむ",
+   "aliases": [
+    "ねむは焼肉が食べたい (森下ねむ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ねむは焼肉が食べたい」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ねむは焼肉が食べたい (森下ねむ)",
+     "context": "",
+     "note": "社团「ねむは焼肉が食べたい」的作者"
+    }
+   ]
+  },
+  {
    "name": "楓牙",
    "aliases": [
     "枫牙"
@@ -15482,7 +16659,7 @@
    "aliases": [],
    "mentions": 1,
    "users": 1,
-   "likes": 154,
+   "likes": 155,
    "lowConfidence": false,
    "notes": [
     "过于勤奋，b站活跃，画风好模仿"
@@ -15661,6 +16838,29 @@
    ]
   },
   {
+   "name": "浅貝もっちぬ",
+   "aliases": [
+    "餅犬製作所 (浅貝もっちぬ)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「餅犬製作所」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "餅犬製作所 (浅貝もっちぬ)",
+     "context": "",
+     "note": "社团「餅犬製作所」的作者"
+    }
+   ]
+  },
+  {
    "name": "海岛千本",
    "aliases": [],
    "mentions": 1,
@@ -15756,6 +16956,29 @@
    ]
   },
   {
+   "name": "潮汐きよし",
+   "aliases": [
+    "潮騒 (潮汐きよし)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「潮騒」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "潮騒 (潮汐きよし)",
+     "context": "",
+     "note": "社团「潮騒」的作者"
+    }
+   ]
+  },
+  {
    "name": "潮騷",
    "aliases": [],
    "mentions": 1,
@@ -15813,6 +17036,29 @@
      "written": "瀬奈陽太郎",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "無望菜志",
+   "aliases": [
+    "ドダメ屋さん (無望菜志)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ドダメ屋さん」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ドダメ屋さん (無望菜志)",
+     "context": "",
+     "note": "社团「ドダメ屋さん」的作者"
     }
    ]
   },
@@ -15998,6 +17244,29 @@
    ]
   },
   {
+   "name": "瓦爺",
+   "aliases": [
+    "瓦屋工房 (瓦爺)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「瓦屋工房」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "瓦屋工房 (瓦爺)",
+     "context": "",
+     "note": "社团「瓦屋工房」的作者"
+    }
+   ]
+  },
+  {
    "name": "田辺京",
    "aliases": [
     "田边京"
@@ -16082,6 +17351,29 @@
    ]
   },
   {
+   "name": "畳",
+   "aliases": [
+    "WASABI (畳)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「WASABI」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "WASABI (畳)",
+     "context": "",
+     "note": "社团「WASABI」的作者"
+    }
+   ]
+  },
+  {
    "name": "発電ペンギン",
    "aliases": [],
    "mentions": 1,
@@ -16156,6 +17448,29 @@
      "written": "真锅让治",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "矼房",
+   "aliases": [
+    "飛行式 (矼房)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「飛行式」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "飛行式 (矼房)",
+     "context": "",
+     "note": "社团「飛行式」的作者"
     }
    ]
   },
@@ -16379,6 +17694,27 @@
      "written": "羽原",
      "context": "",
      "note": ""
+    }
+   ]
+  },
+  {
+   "name": "脆炒瓜子",
+   "aliases": [],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "留档清单中的作者名"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "脆炒瓜子",
+     "context": "",
+     "note": "留档清单中的作者名"
     }
    ]
   },
@@ -16991,6 +18327,29 @@
    ]
   },
   {
+   "name": "青色3号",
+   "aliases": [
+    "Type-3 (青色3号)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「Type-3」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "Type-3 (青色3号)",
+     "context": "",
+     "note": "社团「Type-3」的作者"
+    }
+   ]
+  },
+  {
    "name": "風の声",
    "aliases": [],
    "mentions": 1,
@@ -17136,6 +18495,29 @@
      "written": "鸣子花春",
      "context": "",
      "note": "点名画师，未附评价（中文写法，不确定）"
+    }
+   ]
+  },
+  {
+   "name": "鳶村",
+   "aliases": [
+    "ほるもんカレー (鳶村)"
+   ],
+   "mentions": 1,
+   "users": 1,
+   "likes": 0,
+   "lowConfidence": false,
+   "notes": [
+    "社团「ほるもんカレー」的作者"
+   ],
+   "evidence": [
+    {
+     "rpid": 323842288481,
+     "commenter": "东方不氪",
+     "isSub": false,
+     "written": "ほるもんカレー (鳶村)",
+     "context": "",
+     "note": "社团「ほるもんカレー」的作者"
     }
    ]
   },
@@ -17666,6 +19048,19 @@
    ],
    "resolved": "",
    "desc": "提到作品/作者，未点名画师",
+   "pictures": []
+  },
+  {
+   "rpid": 323841827137,
+   "rootNo": 298,
+   "user": "东方不氪",
+   "like": 0,
+   "ctime": 1797852432,
+   "works": [
+    "百浊之塔"
+   ],
+   "resolved": "",
+   "desc": "只报单行本名『百浊之塔』，未点名画师",
    "pictures": []
   }
  ]

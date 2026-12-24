@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21 10:55:57",
+ "generatedAt": "2026-12-24 10:35:00",
  "comments": {
   "325593159568": {
    "category": "chat",
@@ -425,6 +425,447 @@
    "works": [],
    "reason": "询问视频里说的是哪位画师",
    "mentions": []
+  },
+  "323842288481": {
+   "category": "artist_rec",
+   "artists": [
+    "はとめ本舗",
+    "潮汐きよし",
+    "傭兵の人権感",
+    "よふかしのへや",
+    "無望菜志",
+    "みぞね",
+    "こもた",
+    "モチ",
+    "nnnn",
+    "柳原ミツキ",
+    "犬侍",
+    "半里バード",
+    "ふけまち",
+    "うこ",
+    "おししお",
+    "iumu",
+    "エロ井ロエ",
+    "ひみつ",
+    "s73d",
+    "はつやすみ",
+    "Fataaa",
+    "中村六翅",
+    "彥",
+    "shuffle",
+    "Ricky",
+    "博哥",
+    "青色3号",
+    "なかまい",
+    "りょう",
+    "エデン&イブ",
+    "Monaim",
+    "ミコジン",
+    "きんだつ",
+    "鳶村",
+    "Myamul",
+    "bechu",
+    "Fatalpulse",
+    "あらきかなお",
+    "いなそつ",
+    "ねこめたる",
+    "脆炒瓜子",
+    "WaterRing",
+    "ちょいもず",
+    "森下ねむ",
+    "うがつまつき",
+    "IA1010",
+    "スギユウ",
+    "クロマユ",
+    "丑露ムキ",
+    "瓦爺",
+    "矼房",
+    "ケミガワ",
+    "本条たたみ",
+    "おりーぶ",
+    "as109",
+    "浅貝もっちぬ",
+    "畳",
+    "かろちー",
+    "ユーキ菜園"
+   ],
+   "works": [],
+   "reason": "「紧急留档」清单，逐行列本子社团与作者",
+   "mentions": [
+    {
+     "name_as_written": "はとめ本舗",
+     "canonical_guess": "はとめ本舗",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "潮騒 (潮汐きよし)",
+     "canonical_guess": "潮汐きよし",
+     "note": "社团「潮騒」的作者"
+    },
+    {
+     "name_as_written": "傭兵の人権感",
+     "canonical_guess": "傭兵の人権感",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "よふかしのへや",
+     "canonical_guess": "よふかしのへや",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "ドダメ屋さん (無望菜志)",
+     "canonical_guess": "無望菜志",
+     "note": "社团「ドダメ屋さん」的作者"
+    },
+    {
+     "name_as_written": "みぞね",
+     "canonical_guess": "みぞね",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "こもた",
+     "canonical_guess": "こもた",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "RIN(モチ)",
+     "canonical_guess": "モチ",
+     "note": "社团「RIN」的作者"
+    },
+    {
+     "name_as_written": "とのこいろ (nnnn)",
+     "canonical_guess": "nnnn",
+     "note": "社团「とのこいろ」的作者"
+    },
+    {
+     "name_as_written": "I&#39;m moralist (柳原ミツキ、犬侍、半里バード)",
+     "canonical_guess": "柳原ミツキ",
+     "note": "社团「I'm moralist」的作者之一"
+    },
+    {
+     "name_as_written": "I&#39;m moralist (柳原ミツキ、犬侍、半里バード)",
+     "canonical_guess": "犬侍",
+     "note": "社团「I'm moralist」的作者之一"
+    },
+    {
+     "name_as_written": "I&#39;m moralist (柳原ミツキ、犬侍、半里バード)",
+     "canonical_guess": "半里バード",
+     "note": "社团「I'm moralist」的作者之一"
+    },
+    {
+     "name_as_written": "ふけまち",
+     "canonical_guess": "ふけまち",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "えだまめ亭 (うこ)ナポ",
+     "canonical_guess": "うこ",
+     "note": "社团「えだまめ亭」的作者"
+    },
+    {
+     "name_as_written": "おちちお (おししお)",
+     "canonical_guess": "おししお",
+     "note": "社团「おちちお」的作者"
+    },
+    {
+     "name_as_written": "iumu",
+     "canonical_guess": "iumu",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "エロ井ロエ",
+     "canonical_guess": "エロ井ロエ",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "ひみつの縄小屋 (ひみつ)",
+     "canonical_guess": "ひみつ",
+     "note": "社团「ひみつの縄小屋」的作者"
+    },
+    {
+     "name_as_written": "砂亭 (s73d)",
+     "canonical_guess": "s73d",
+     "note": "社团「砂亭」的作者"
+    },
+    {
+     "name_as_written": "はつやすみ",
+     "canonical_guess": "はつやすみ",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "東泉重工 (Fataaa)",
+     "canonical_guess": "Fataaa",
+     "note": "社团「東泉重工」的作者"
+    },
+    {
+     "name_as_written": "朝花社同人 (中村六翅)",
+     "canonical_guess": "中村六翅",
+     "note": "社团「朝花社同人」的作者"
+    },
+    {
+     "name_as_written": "正経同人 (彥)",
+     "canonical_guess": "彥",
+     "note": "社团「正経同人」的作者"
+    },
+    {
+     "name_as_written": "新生ロリショタ (shuffle、kozi)",
+     "canonical_guess": "shuffle",
+     "note": "社团「新生ロリショタ」的作者之一"
+    },
+    {
+     "name_as_written": "Ricky",
+     "canonical_guess": "Ricky",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "CreShadow (博哥)",
+     "canonical_guess": "博哥",
+     "note": "社团「CreShadow」的作者"
+    },
+    {
+     "name_as_written": "Type-3 (青色3号)",
+     "canonical_guess": "青色3号",
+     "note": "社团「Type-3」的作者"
+    },
+    {
+     "name_as_written": "NANACAN (な木瀬樹、なかまい)",
+     "canonical_guess": "なかまい",
+     "note": "社团「NANACAN」的作者之一"
+    },
+    {
+     "name_as_written": "めたもる (りょう)",
+     "canonical_guess": "りょう",
+     "note": "社团「めたもる」的作者"
+    },
+    {
+     "name_as_written": "エデン&amp;イブ",
+     "canonical_guess": "エデン&イブ",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "Monaim",
+     "canonical_guess": "Monaim",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "みじ屋 (ミコジン)",
+     "canonical_guess": "ミコジン",
+     "note": "社团「みじ屋」的作者"
+    },
+    {
+     "name_as_written": "きんだつ",
+     "canonical_guess": "きんだつ",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "ほるもんカレー (鳶村)",
+     "canonical_guess": "鳶村",
+     "note": "社团「ほるもんカレー」的作者"
+    },
+    {
+     "name_as_written": "エロクマ (Myamul)",
+     "canonical_guess": "Myamul",
+     "note": "社团「エロクマ」的作者"
+    },
+    {
+     "name_as_written": "bechu",
+     "canonical_guess": "bechu",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "Fatalpulse",
+     "canonical_guess": "Fatalpulse",
+     "note": "留档清单中的社团名"
+    },
+    {
+     "name_as_written": "ciaociao (あらきかなお)",
+     "canonical_guess": "あらきかなお",
+     "note": "社团「ciaociao」的作者"
+    },
+    {
+     "name_as_written": "粉末抹茶 (いなそつ)",
+     "canonical_guess": "いなそつ",
+     "note": "社团「粉末抹茶」的作者"
+    },
+    {
+     "name_as_written": "合衆国ネタメコル (ねこめたる)",
+     "canonical_guess": "ねこめたる",
+     "note": "社团「合衆国ネタメコル」的作者"
+    },
+    {
+     "name_as_written": "脆炒瓜子",
+     "canonical_guess": "脆炒瓜子",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "水之色 (WaterRing)",
+     "canonical_guess": "WaterRing",
+     "note": "社团「水之色」的作者"
+    },
+    {
+     "name_as_written": "棚からマリアージュ (ちょいもず)",
+     "canonical_guess": "ちょいもず",
+     "note": "社团「棚からマリアージュ」的作者"
+    },
+    {
+     "name_as_written": "ねむは焼肉が食べたい (森下ねむ)",
+     "canonical_guess": "森下ねむ",
+     "note": "社团「ねむは焼肉が食べたい」的作者"
+    },
+    {
+     "name_as_written": "うがつまつき",
+     "canonical_guess": "うがつまつき",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "IA1010",
+     "canonical_guess": "IA1010",
+     "note": "留档清单中的作者名"
+    },
+    {
+     "name_as_written": "しろくろうさ (スギユウ)",
+     "canonical_guess": "スギユウ",
+     "note": "社团「しろくろうさ」的作者"
+    },
+    {
+     "name_as_written": "ブラックコクーン (クロマユ)",
+     "canonical_guess": "クロマユ",
+     "note": "社团「ブラックコクーン」的作者"
+    },
+    {
+     "name_as_written": "埋葬ノ底 (丑露ムキ)",
+     "canonical_guess": "丑露ムキ",
+     "note": "社团「埋葬ノ底」的作者"
+    },
+    {
+     "name_as_written": "瓦屋工房 (瓦爺)",
+     "canonical_guess": "瓦爺",
+     "note": "社团「瓦屋工房」的作者"
+    },
+    {
+     "name_as_written": "飛行式 (矼房)",
+     "canonical_guess": "矼房",
+     "note": "社团「飛行式」的作者"
+    },
+    {
+     "name_as_written": "ぶた小屋 (ケミガワ)",
+     "canonical_guess": "ケミガワ",
+     "note": "社团「ぶた小屋」的作者"
+    },
+    {
+     "name_as_written": "WASABI (本条たたみ)",
+     "canonical_guess": "本条たたみ",
+     "note": "社团「WASABI」的作者"
+    },
+    {
+     "name_as_written": "六丁の目 (おりーぶ)",
+     "canonical_guess": "おりーぶ",
+     "note": "社团「六丁の目」的作者"
+    },
+    {
+     "name_as_written": "正経同人 (As109)",
+     "canonical_guess": "as109",
+     "note": "社团「正経同人」的作者"
+    },
+    {
+     "name_as_written": "餅犬製作所 (浅貝もっちぬ)",
+     "canonical_guess": "浅貝もっちぬ",
+     "note": "社团「餅犬製作所」的作者"
+    },
+    {
+     "name_as_written": "WASABI (畳)",
+     "canonical_guess": "畳",
+     "note": "社团「WASABI」的作者"
+    },
+    {
+     "name_as_written": "餅屋 (かろちー)",
+     "canonical_guess": "かろちー",
+     "note": "社团「餅屋」的作者"
+    },
+    {
+     "name_as_written": "ユーキ菜園",
+     "canonical_guess": "ユーキ菜園",
+     "note": "留档清单中的社团名"
+    }
+   ]
+  },
+  "323841827137": {
+   "category": "work_only",
+   "artists": [],
+   "works": [
+    "百浊之塔"
+   ],
+   "reason": "只报单行本名『百浊之塔』，未点名画师",
+   "mentions": []
+  },
+  "327873947760": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "附和「这是真goat」，无具体画师或作品",
+   "mentions": []
+  },
+  "327689250384": {
+   "category": "ask",
+   "artists": [],
+   "works": [],
+   "reason": "问怎么搜索，求入口",
+   "mentions": []
+  },
+  "327874050080": {
+   "category": "artist_rec",
+   "artists": [
+    "師走の翁"
+   ],
+   "reason": "评价师走人物动态感十足",
+   "mentions": [
+    {
+     "name_as_written": "师走",
+     "canonical_guess": "師走の翁",
+     "note": "评价人物动态感"
+    }
+   ]
+  },
+  "323838698481": {
+   "category": "chat",
+   "artists": [],
+   "works": [],
+   "reason": "@两位用户并发表情，无画师或作品",
+   "mentions": []
+  },
+  "323841676385": {
+   "category": "artist_rec",
+   "artists": [
+    "吉田killy",
+    "berg"
+   ],
+   "reason": "点名吉田killy与berg",
+   "mentions": [
+    {
+     "name_as_written": "吉田killy",
+     "canonical_guess": "吉田killy",
+     "note": ""
+    },
+    {
+     "name_as_written": "berg",
+     "canonical_guess": "berg",
+     "note": "名单外，拼写待核实"
+    }
+   ]
+  },
+  "327738610304": {
+   "category": "artist_rec",
+   "artists": [
+    "swd3e2"
+   ],
+   "reason": "报出画师名 swd3e2",
+   "mentions": [
+    {
+     "name_as_written": "swd3e2",
+     "canonical_guess": "swd3e2",
+     "note": "名单外，拼写待核实"
+    }
+   ]
   }
  }
 }
